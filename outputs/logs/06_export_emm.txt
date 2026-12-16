@@ -1,0 +1,74 @@
+Warning message:
+package 'emmeans' was built under R version 4.5.3 
+   condition  group the.emmean        SE  df  asymp.LCL   asymp.UCL pri.fac
+1        can    3-4 -0.7411315 0.4879692 Inf -1.6975337  0.21527057     can
+2       must    3-4 -2.0432168 0.5414901 Inf -3.1045179 -0.98191577    must
+3       Vnpa    3-4 -1.2693131 0.6564905 Inf -2.5560107  0.01738461    Vnpa
+4      RMnpa    3-4 -1.0202585 0.6496700 Inf -2.2935884  0.25307130   RMnpa
+5        can    4-5 -0.4455490 0.4419496 Inf -1.3117543  0.42065620     can
+6       must    4-5 -1.9560346 0.5017637 Inf -2.9394734 -0.97259589    must
+7       Vnpa    4-5 -0.8100599 0.6069970 Inf -1.9997521  0.37963228    Vnpa
+8      RMnpa    4-5 -1.5929783 0.6227493 Inf -2.8135445 -0.37241209   RMnpa
+9        can    5-6  2.1716840 0.4907166 Inf  1.2098971  3.13347085     can
+10      must    5-6 -1.4371435 0.4768494 Inf -2.3717511 -0.50253591    must
+11      Vnpa    5-6  0.5767587 0.6108074 Inf -0.6204019  1.77391925    Vnpa
+12     RMnpa    5-6 -0.9586371 0.6002548 Inf -2.1351148  0.21784067   RMnpa
+13       can Adults  5.5681135 0.6689504 Inf  4.2569949  6.87923216     can
+14      must Adults -5.8306475 0.7337347 Inf -7.2687411 -4.39255399    must
+15      Vnpa Adults  3.5787150 0.5304783 Inf  2.5389966  4.61843336    Vnpa
+16     RMnpa Adults -5.2116592 0.6403469 Inf -6.4667160 -3.95660238   RMnpa
+       lcmpl      rcmpl
+1  -1.359858         NA
+2         NA -1.2703103
+3  -2.069259 -0.7150898
+4  -1.534019 -0.7150898
+5  -1.063854         NA
+6         NA -1.2485956
+7  -1.594427 -0.4153393
+8  -1.986244 -0.8224604
+9   1.453920         NA
+10        NA -0.6967753
+11 -0.184064  1.1209056
+12 -1.412715 -0.3550544
+13  4.428823         NA
+14        NA -4.5089500
+15  2.713864  4.1952107
+16 -6.058623 -4.1226525
+group = 3-4:
+ contrast      estimate        SE  df z.ratio p.value
+ can - must    1.302085 0.5418234 Inf   2.403  0.0765
+ can - Vnpa    0.528182 0.4675415 Inf   1.130  0.6711
+ can - RMnpa   0.279127 0.5812190 Inf   0.480  0.9635
+ must - Vnpa  -0.773904 0.6572864 Inf  -1.177  0.6412
+ must - RMnpa -1.022958 0.4999863 Inf  -2.046  0.1712
+ Vnpa - RMnpa -0.249055 0.5299455 Inf  -0.470  0.9657
+
+group = 4-5:
+ contrast      estimate        SE  df z.ratio p.value
+ can - must    1.510486 0.5039907 Inf   2.997  0.0145
+ can - Vnpa    0.364511 0.4455950 Inf   0.818  0.8460
+ can - RMnpa   1.147429 0.5692432 Inf   2.016  0.1821
+ must - Vnpa  -1.145975 0.6187945 Inf  -1.852  0.2491
+ must - RMnpa -0.363056 0.4801745 Inf  -0.756  0.8741
+ Vnpa - RMnpa  0.782918 0.5233869 Inf   1.496  0.4400
+
+group = 5-6:
+ contrast      estimate        SE  df z.ratio p.value
+ can - must    3.608827 0.5282674 Inf   6.831 <0.0001
+ can - Vnpa    1.594925 0.4910445 Inf   3.248  0.0064
+ can - RMnpa   3.130321 0.5787438 Inf   5.409 <0.0001
+ must - Vnpa  -2.013902 0.5967823 Inf  -3.375  0.0041
+ must - RMnpa -0.478506 0.4563490 Inf  -1.049  0.7208
+ Vnpa - RMnpa  1.535396 0.5188128 Inf   2.959  0.0163
+
+group = Adults:
+ contrast      estimate        SE  df z.ratio p.value
+ can - must   11.398761 0.9541354 Inf  11.947 <0.0001
+ can - Vnpa    1.989399 0.6829489 Inf   2.913  0.0188
+ can - RMnpa  10.779773 0.8719009 Inf  12.364 <0.0001
+ must - Vnpa  -9.409362 0.8565493 Inf -10.985 <0.0001
+ must - RMnpa -0.618988 0.8057461 Inf  -0.768  0.8688
+ Vnpa - RMnpa  8.790374 0.7556721 Inf  11.633 <0.0001
+
+Results are given on the log odds ratio (not the response) scale. 
+P value adjustment: tukey method for comparing a family of 4 estimates 

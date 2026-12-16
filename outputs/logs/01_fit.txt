@@ -1,0 +1,69 @@
+Trials in the data file: 3024 
+        
+         Not want Uncertain Want
+  3-4         353         0  175
+  4-5         411         2  235
+  5-6         309         2  313
+  Adults      631        21  572
+
+Items by condition:
+    
+     RMnpa Vnpa can must
+  1      0    0 126    0
+  2      0    0   0  126
+  3    126    0   0    0
+  4      0  126   0    0
+  5    126    0   0    0
+  7      0  126   0    0
+  8      0  126   0    0
+  9    126    0   0    0
+  10     0  126   0    0
+  11   126    0   0    0
+  12   126    0   0    0
+  13     0  126   0    0
+  14     0  126   0    0
+  15   126    0   0    0
+  16     0    0 126    0
+  17     0    0   0  126
+  18     0    0 126    0
+  19     0    0   0  126
+  20     0    0   0  126
+  21     0    0 126    0
+  22     0    0   0  126
+  23     0    0 126    0
+  24     0    0   0  126
+  25     0    0 126    0
+
+Analysed trials: 2999  participants: 126  items: 24 
+Participants per group:
+   3-4    4-5    5-6 Adults 
+    22     27     26     51 
+
+== m1: random intercepts
+ Groups      Name        Std.Dev.
+ participant (Intercept) 1.930130
+ item        (Intercept) 0.076631
+singular: FALSE 
+NULL
+boundary (singular) fit: see help('isSingular')
+
+== m2: by-participant slopes for condition
+ Groups      Name           Std.Dev. Corr                
+ participant (Intercept)    1.94449                      
+             conditionmust  2.31368  -0.330              
+             conditionVnpa  1.40441   0.292  0.253       
+             conditionRMnpa 1.81038  -0.260  0.803  0.731
+ item        (Intercept)    0.15722                      
+singular: TRUE 
+[1] "boundary (singular) fit: see help('isSingular')"
+
+== m1 against m2
+Data: d
+Models:
+m1: eager ~ condition * group + (1 | participant) + (1 | item)
+m2: eager ~ condition * group + (1 + condition | participant) + (1 | item)
+   npar    AIC    BIC   logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+m1   18 2058.7 2166.8 -1011.34    2022.7                         
+m2   27 2013.8 2176.0  -979.92    1959.8 62.854  9  3.765e-10 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

@@ -1,0 +1,119 @@
+trials: 897  children: 75  items: 12 
+
+== eager ~ contour * group + lexsum + lexdiff + (1 | participant) + (1 | item) 
+   logLik -405.5  AIC 831.1  singular: FALSE  messages:  
+ Groups      Name        Std.Dev.
+ participant (Intercept) 1.339   
+ item        (Intercept) 0.143   
+
+== eager ~ contour * group + lexsum + lexdiff + contour:lexdiff + (1 | participant) + (1 | item) 
+   logLik -400.6  AIC 823.3  singular: FALSE  messages:  
+ Groups      Name        Std.Dev.
+ participant (Intercept) 1.357   
+ item        (Intercept) 0.154   
+                 estimate     SE       z      p     OR  OR.lo OR.hi
+(Intercept)        0.2968 0.3949  0.7514 0.4524 1.3455 0.6204 2.918
+contour           -0.5942 0.3618 -1.6422 0.1005 0.5520 0.2716 1.122
+group4-5          -0.3450 0.4870 -0.7083 0.4788 0.7082 0.2726 1.840
+group5-6          -1.0546 0.5605 -1.8813 0.0599 0.3483 0.1161 1.045
+lexsum             1.1392 0.1392  8.1854 0.0000 3.1241 2.3783 4.104
+lexdiff            0.0857 0.0970  0.8830 0.3772 1.0894 0.9008 1.318
+contour:group4-5   0.8451 0.4708  1.7951 0.0726 2.3281 0.9253 5.857
+contour:group5-6   0.9667 0.5312  1.8199 0.0688 2.6292 0.9283 7.446
+contour:lexdiff    0.3117 0.1014  3.0751 0.0021 1.3657 1.1197 1.666
+
+== LRT contour x lexical distinction
+Data: imp
+Models:
+mA: eager ~ contour * group + lexsum + lexdiff + (1 | participant) + (1 | item)
+mB: eager ~ contour * group + lexsum + lexdiff + contour:lexdiff + (1 | participant) + (1 | item)
+   npar AIC BIC logLik -2*log(L) Chisq Df Pr(>Chisq)   
+mA   10 831 879   -406       811                       
+mB   11 823 876   -401       801  9.77  1     0.0018 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+== eager ~ contour * group + lexsum + lexdiff + contour:group:lexdiff + (1 | participant) + (1 | item) 
+   logLik -398.5  AIC 823  singular: FALSE  messages:  
+ Groups      Name        Std.Dev.
+ participant (Intercept) 1.386   
+ item        (Intercept) 0.159   
+                         estimate     SE       z      p     OR  OR.lo  OR.hi
+(Intercept)                0.3109 0.4020  0.7733 0.4393 1.3646 0.6206  3.001
+contour                   -0.4755 0.4766 -0.9977 0.3184 0.6216 0.2443  1.582
+group4-5                  -0.3675 0.4953 -0.7419 0.4581 0.6925 0.2623  1.828
+group5-6                  -1.0806 0.5703 -1.8948 0.0581 0.3394 0.1110  1.038
+lexsum                     1.1526 0.1420  8.1163 0.0000 3.1666 2.3972  4.183
+lexdiff                    0.0861 0.0986  0.8730 0.3827 1.0899 0.8983  1.322
+contour:group4-5           1.1272 0.6390  1.7641 0.0777 3.0871 0.8824 10.801
+contour:group5-6           0.1223 0.7792  0.1569 0.8753 1.1301 0.2454  5.204
+contour:group3-4:lexdiff   0.2142 0.2737  0.7825 0.4339 1.2388 0.7245  2.118
+contour:group4-5:lexdiff   0.0647 0.1659  0.3902 0.6964 1.0669 0.7707  1.477
+contour:group5-6:lexdiff   0.5119 0.1462  3.5006 0.0005 1.6684 1.2527  2.222
+
+== LRT contour x lexical distinction x group
+Data: imp
+Models:
+mB: eager ~ contour * group + lexsum + lexdiff + contour:lexdiff + (1 | participant) + (1 | item)
+mC: eager ~ contour * group + lexsum + lexdiff + contour:group:lexdiff + (1 | participant) + (1 | item)
+   npar AIC BIC logLik -2*log(L) Chisq Df Pr(>Chisq)
+mB   11 823 876   -401       801                    
+mC   13 823 885   -399       797  4.26  2       0.12
+boundary (singular) fit: see help('isSingular')
+
+== eager ~ contour * group + lexsum + lexdiff + contour:lexdiff + (1 + contour || participant) + (1 | item) 
+   logLik -400.6  AIC 825.3  singular: TRUE  messages: boundary (singular) fit: see help('isSingular') 
+ Groups        Name        Std.Dev.
+ participant   (Intercept) 1.357   
+ participant.1 contour     0.000   
+ item          (Intercept) 0.154   
+                 estimate     SE       z      p     OR  OR.lo OR.hi
+(Intercept)        0.2968 0.3937  0.7537 0.4511 1.3455 0.6219 2.911
+contour           -0.5942 0.3551 -1.6731 0.0943 0.5520 0.2752 1.107
+group4-5          -0.3450 0.4854 -0.7106 0.4773 0.7082 0.2735 1.834
+group5-6          -1.0546 0.5593 -1.8853 0.0594 0.3483 0.1164 1.043
+lexsum             1.1392 0.1287  8.8500 0.0000 3.1241 2.4275 4.021
+lexdiff            0.0857 0.0970  0.8828 0.3773 1.0895 0.9007 1.318
+contour:group4-5   0.8450 0.4631  1.8248 0.0680 2.3281 0.9393 5.770
+contour:group5-6   0.9667 0.5251  1.8408 0.0657 2.6292 0.9393 7.359
+contour:lexdiff    0.3117 0.1003  3.1086 0.0019 1.3657 1.1221 1.662
+
+== eager ~ cont * group + cont:boris + cont:prepi + (1 | participant) + (1 | item) 
+   logLik -400.6  AIC 825.3  singular: FALSE  messages:  
+ Groups      Name        Std.Dev.
+ participant (Intercept) 1.357   
+ item        (Intercept) 0.154   
+                  estimate     SE      z      p     OR  OR.lo  OR.hi
+(Intercept)         0.5860 0.4400  1.332 0.1829 1.7967 0.7586 4.2558
+contVnpa           -0.5810 0.3844 -1.511 0.1307 0.5593 0.2633 1.1882
+group4-5           -0.7611 0.5463 -1.393 0.1636 0.4672 0.1601 1.3629
+group5-6           -1.5248 0.6385 -2.388 0.0169 0.2177 0.0623 0.7608
+contVnpa:group4-5   0.8373 0.4770  1.755 0.0792 2.3101 0.9070 5.8833
+contVnpa:group5-6   0.9451 0.5722  1.652 0.0986 2.5732 0.8383 7.8989
+contRMnpa:boris     0.4952 0.1367  3.622 0.0003 1.6409 1.2552 2.1451
+contVnpa:boris      0.8151 0.1376  5.925 0.0000 2.2593 1.7254 2.9584
+contRMnpa:prepi     0.6366 0.1333  4.777 0.0000 1.8901 1.4556 2.4543
+contVnpa:prepi      0.3313 0.1308  2.532 0.0113 1.3927 1.0777 1.7998
+
+R version 4.5.2 (2025-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: /root/mm/root/envs/renv/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] lme4_1.1-38  Matrix_1.7-4
+
+loaded via a namespace (and not attached):
+ [1] lattice_0.23-1   splines_4.5.2    Rdpack_2.6.6     cli_3.6.6        nloptr_2.2.1     grid_4.5.2       reformulas_0.4.4 compiler_4.5.2   boot_1.3-32      rbibutils_2.4.1  tools_4.5.2     
+[12] nlme_3.1-170     minqa_1.2.8      Rcpp_1.1.2       rlang_1.3.0      MASS_7.3-66     

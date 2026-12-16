@@ -1,0 +1,43 @@
+
+== nloptwrap 
+logLik: -818   singular: FALSE 
+messages: Model failed to converge with max|grad| = 0.00511393 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting. 
+                        Estimate Std. Error
+(Intercept)               -0.751      0.540
+conditionmust             -1.307      0.480
+conditionVnpa             -0.506      0.432
+conditionRMnpa            -0.209      0.459
+group4-5                   0.258      0.721
+group5-6                   2.977      0.761
+conditionmust:group4-5    -0.169      0.623
+conditionVnpa:group4-5     0.204      0.575
+conditionRMnpa:group4-5   -0.804      0.618
+conditionmust:group5-6    -2.339      0.666
+conditionVnpa:group5-6    -1.121      0.621
+conditionRMnpa:group5-6   -2.923      0.658
+
+== Nelder_Mead 
+logLik: -818   singular: FALSE 
+messages: Model failed to converge with max|grad| = 0.10191 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting. 
+                        Estimate Std. Error
+(Intercept)               -0.720      0.541
+conditionmust             -1.343      0.478
+conditionVnpa             -0.524      0.429
+conditionRMnpa            -0.235      0.454
+group4-5                   0.220      0.725
+group5-6                   2.943      0.762
+conditionmust:group4-5    -0.124      0.622
+conditionVnpa:group4-5     0.229      0.573
+conditionRMnpa:group4-5   -0.761      0.612
+conditionmust:group5-6    -2.289      0.665
+conditionVnpa:group5-6    -1.107      0.619
+conditionRMnpa:group5-6   -2.902      0.652
+Warning messages:
+1: In checkConv(attr(opt, "derivs"), opt$par, ctrl = control$checkConv,  :
+  Model failed to converge with max|grad| = 0.00511393 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting.
+2: In checkConv(attr(opt, "derivs"), opt$par, ctrl = control$checkConv,  :
+  Model failed to converge with max|grad| = 0.10191 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting.

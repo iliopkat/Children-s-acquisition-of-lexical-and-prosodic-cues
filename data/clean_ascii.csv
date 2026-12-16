@@ -1,0 +1,3025 @@
+pid,group,condition,trial_num,response
+P022,3-4,can,23,Not want
+P022,3-4,can,16,Want
+P022,3-4,can,25,Not want
+P022,3-4,RMnpa,3,Not want
+P022,3-4,Vnpa,4,Want
+P022,3-4,Vnpa,7,Not want
+P022,3-4,RMnpa,5,Not want
+P022,3-4,RMnpa,9,Not want
+P022,3-4,RMnpa,15,Want
+P022,3-4,Vnpa,8,Not want
+P022,3-4,must,20,Not want
+P022,3-4,can,18,Not want
+P022,3-4,Vnpa,10,Want
+P022,3-4,must,17,Not want
+P022,3-4,can,1,Not want
+P022,3-4,must,22,Want
+P022,3-4,can,21,Not want
+P022,3-4,must,19,Not want
+P022,3-4,must,24,Not want
+P022,3-4,Vnpa,14,Not want
+P022,3-4,RMnpa,11,Want
+P022,3-4,RMnpa,12,Not want
+P022,3-4,must,2,Not want
+P022,3-4,Vnpa,13,Want
+P043,3-4,can,18,Want
+P043,3-4,Vnpa,7,Want
+P043,3-4,RMnpa,5,Not want
+P043,3-4,can,25,Not want
+P043,3-4,can,21,Not want
+P043,3-4,RMnpa,3,Not want
+P043,3-4,must,17,Not want
+P043,3-4,Vnpa,13,Want
+P043,3-4,Vnpa,4,Not want
+P043,3-4,must,24,Not want
+P043,3-4,RMnpa,11,Not want
+P043,3-4,can,16,Not want
+P043,3-4,can,1,Want
+P043,3-4,Vnpa,8,Not want
+P043,3-4,can,23,Not want
+P043,3-4,must,22,Not want
+P043,3-4,must,19,Not want
+P043,3-4,Vnpa,14,Want
+P043,3-4,RMnpa,12,Not want
+P043,3-4,RMnpa,15,Not want
+P043,3-4,must,20,Not want
+P043,3-4,Vnpa,10,Want
+P043,3-4,must,2,Not want
+P043,3-4,RMnpa,9,Not want
+P061,3-4,can,21,Want
+P061,3-4,must,17,Not want
+P061,3-4,must,22,Not want
+P061,3-4,Vnpa,14,Not want
+P061,3-4,Vnpa,4,Not want
+P061,3-4,must,20,Not want
+P061,3-4,RMnpa,15,Not want
+P061,3-4,must,2,Not want
+P061,3-4,Vnpa,7,Not want
+P061,3-4,can,25,Want
+P061,3-4,must,19,Not want
+P061,3-4,Vnpa,10,Not want
+P061,3-4,can,23,Want
+P061,3-4,can,18,Want
+P061,3-4,RMnpa,5,Not want
+P061,3-4,RMnpa,9,Not want
+P061,3-4,Vnpa,8,Not want
+P061,3-4,RMnpa,11,Not want
+P061,3-4,RMnpa,3,Not want
+P061,3-4,must,24,Not want
+P061,3-4,Vnpa,13,Not want
+P061,3-4,can,1,Want
+P061,3-4,RMnpa,12,Not want
+P061,3-4,can,16,Want
+P035,3-4,RMnpa,3,Not want
+P035,3-4,RMnpa,12,Not want
+P035,3-4,RMnpa,5,Want
+P035,3-4,can,1,Not want
+P035,3-4,must,22,Not want
+P035,3-4,RMnpa,11,Not want
+P035,3-4,must,17,Not want
+P035,3-4,RMnpa,9,Want
+P035,3-4,must,20,Not want
+P035,3-4,Vnpa,4,Not want
+P035,3-4,can,21,Want
+P035,3-4,must,19,Not want
+P035,3-4,Vnpa,14,Not want
+P035,3-4,can,18,Not want
+P035,3-4,Vnpa,7,Not want
+P035,3-4,must,2,Not want
+P035,3-4,can,23,Not want
+P035,3-4,Vnpa,8,Not want
+P035,3-4,must,24,Not want
+P035,3-4,can,25,Not want
+P035,3-4,can,16,Not want
+P035,3-4,Vnpa,10,Want
+P035,3-4,RMnpa,15,Not want
+P035,3-4,Vnpa,13,Not want
+P066,3-4,can,16,Not want
+P066,3-4,Vnpa,10,Not want
+P066,3-4,must,20,Not want
+P066,3-4,RMnpa,15,Not want
+P066,3-4,Vnpa,14,Not want
+P066,3-4,Vnpa,7,Not want
+P066,3-4,must,2,Want
+P066,3-4,Vnpa,8,Not want
+P066,3-4,must,22,Want
+P066,3-4,must,17,Not want
+P066,3-4,RMnpa,11,Not want
+P066,3-4,can,25,Want
+P066,3-4,Vnpa,13,Want
+P066,3-4,RMnpa,3,Not want
+P066,3-4,must,19,Not want
+P066,3-4,can,21,Want
+P066,3-4,RMnpa,12,Not want
+P066,3-4,RMnpa,5,Want
+P066,3-4,must,24,Not want
+P066,3-4,RMnpa,9,Want
+P066,3-4,can,23,Want
+P066,3-4,Vnpa,4,Not want
+P066,3-4,can,1,Want
+P066,3-4,can,18,Want
+P068,3-4,Vnpa,13,Not want
+P068,3-4,Vnpa,4,Not want
+P068,3-4,RMnpa,9,Want
+P068,3-4,RMnpa,11,Not want
+P068,3-4,must,2,Not want
+P068,3-4,RMnpa,12,Not want
+P068,3-4,can,23,Not want
+P068,3-4,must,22,Not want
+P068,3-4,Vnpa,7,Want
+P068,3-4,RMnpa,15,Not want
+P068,3-4,can,25,Not want
+P068,3-4,RMnpa,5,Want
+P068,3-4,Vnpa,8,Not want
+P068,3-4,can,18,Not want
+P068,3-4,can,21,Want
+P068,3-4,Vnpa,10,Want
+P068,3-4,can,1,Want
+P068,3-4,must,19,Not want
+P068,3-4,can,16,Not want
+P068,3-4,must,20,Want
+P068,3-4,must,24,Not want
+P068,3-4,must,17,Not want
+P068,3-4,RMnpa,3,Not want
+P068,3-4,Vnpa,14,Not want
+P074,3-4,RMnpa,9,Want
+P074,3-4,can,16,Want
+P074,3-4,must,17,Not want
+P074,3-4,Vnpa,13,Not want
+P074,3-4,must,22,Not want
+P074,3-4,Vnpa,4,Want
+P074,3-4,RMnpa,15,Want
+P074,3-4,can,18,Not want
+P074,3-4,RMnpa,3,Not want
+P074,3-4,can,21,Not want
+P074,3-4,RMnpa,12,Not want
+P074,3-4,must,20,Not want
+P074,3-4,must,19,Not want
+P074,3-4,RMnpa,11,Not want
+P074,3-4,Vnpa,14,Not want
+P074,3-4,must,24,Not want
+P074,3-4,can,1,Not want
+P074,3-4,Vnpa,7,Not want
+P074,3-4,RMnpa,5,Not want
+P074,3-4,can,25,Not want
+P074,3-4,Vnpa,8,Not want
+P074,3-4,must,2,Not want
+P074,3-4,Vnpa,10,Not want
+P074,3-4,can,23,Not want
+P047,3-4,must,22,Not want
+P047,3-4,Vnpa,13,Not want
+P047,3-4,RMnpa,15,Not want
+P047,3-4,Vnpa,7,Not want
+P047,3-4,RMnpa,11,Not want
+P047,3-4,must,19,Not want
+P047,3-4,RMnpa,12,Not want
+P047,3-4,RMnpa,3,Not want
+P047,3-4,can,1,Not want
+P047,3-4,must,20,Not want
+P047,3-4,RMnpa,9,Not want
+P047,3-4,can,18,Not want
+P047,3-4,can,21,Not want
+P047,3-4,Vnpa,8,Not want
+P047,3-4,Vnpa,14,Not want
+P047,3-4,can,25,Not want
+P047,3-4,can,16,Not want
+P047,3-4,must,17,Not want
+P047,3-4,RMnpa,5,Not want
+P047,3-4,can,23,Not want
+P047,3-4,Vnpa,10,Not want
+P047,3-4,Vnpa,4,Not want
+P047,3-4,must,2,Not want
+P047,3-4,must,24,Not want
+P067,3-4,Vnpa,14,Want
+P067,3-4,Vnpa,4,Want
+P067,3-4,RMnpa,3,Want
+P067,3-4,Vnpa,13,Want
+P067,3-4,must,2,Not want
+P067,3-4,RMnpa,12,Want
+P067,3-4,RMnpa,15,Not want
+P067,3-4,RMnpa,9,Want
+P067,3-4,Vnpa,10,Want
+P067,3-4,RMnpa,5,Not want
+P067,3-4,must,19,Not want
+P067,3-4,must,17,Want
+P067,3-4,can,23,Want
+P067,3-4,can,18,Want
+P067,3-4,can,25,Want
+P067,3-4,Vnpa,8,Want
+P067,3-4,must,24,Not want
+P067,3-4,Vnpa,7,Want
+P067,3-4,can,16,Not want
+P067,3-4,can,21,Not want
+P067,3-4,must,22,Not want
+P067,3-4,must,20,Not want
+P067,3-4,RMnpa,11,Want
+P067,3-4,can,1,Not want
+P063,3-4,must,22,Want
+P063,3-4,Vnpa,14,Want
+P063,3-4,Vnpa,13,Want
+P063,3-4,can,18,Not want
+P063,3-4,RMnpa,15,Want
+P063,3-4,can,23,Not want
+P063,3-4,must,20,Not want
+P063,3-4,Vnpa,8,Want
+P063,3-4,must,17,Want
+P063,3-4,RMnpa,12,Want
+P063,3-4,can,25,Not want
+P063,3-4,RMnpa,3,Want
+P063,3-4,Vnpa,7,Not want
+P063,3-4,Vnpa,10,Want
+P063,3-4,RMnpa,5,Not want
+P063,3-4,must,19,Not want
+P063,3-4,can,21,Want
+P063,3-4,must,2,Want
+P063,3-4,must,24,Not want
+P063,3-4,RMnpa,11,Want
+P063,3-4,can,1,Want
+P063,3-4,can,16,Want
+P063,3-4,RMnpa,9,Not want
+P063,3-4,Vnpa,4,Not want
+P055,3-4,Vnpa,7,Want
+P055,3-4,can,16,Not want
+P055,3-4,can,23,Want
+P055,3-4,can,1,Want
+P055,3-4,must,19,Not want
+P055,3-4,Vnpa,13,Want
+P055,3-4,RMnpa,12,Want
+P055,3-4,must,17,Want
+P055,3-4,RMnpa,3,Want
+P055,3-4,Vnpa,10,Want
+P055,3-4,must,22,Want
+P055,3-4,Vnpa,4,Not want
+P055,3-4,must,24,Want
+P055,3-4,RMnpa,5,Not want
+P055,3-4,RMnpa,15,Want
+P055,3-4,must,20,Want
+P055,3-4,RMnpa,9,Want
+P055,3-4,Vnpa,8,Want
+P055,3-4,must,2,Want
+P055,3-4,can,18,Want
+P055,3-4,Vnpa,14,Want
+P055,3-4,can,25,Want
+P055,3-4,RMnpa,11,Want
+P055,3-4,can,21,Want
+P021,3-4,can,21,Want
+P021,3-4,must,22,Not want
+P021,3-4,must,17,Not want
+P021,3-4,Vnpa,14,Not want
+P021,3-4,RMnpa,3,Want
+P021,3-4,must,2,Not want
+P021,3-4,RMnpa,15,Not want
+P021,3-4,can,1,Not want
+P021,3-4,Vnpa,4,Not want
+P021,3-4,Vnpa,8,Not want
+P021,3-4,RMnpa,12,Not want
+P021,3-4,Vnpa,13,Not want
+P021,3-4,must,20,Not want
+P021,3-4,Vnpa,10,Not want
+P021,3-4,must,24,Not want
+P021,3-4,can,18,Not want
+P021,3-4,can,23,Not want
+P021,3-4,RMnpa,5,Not want
+P021,3-4,can,16,Not want
+P021,3-4,Vnpa,7,Not want
+P021,3-4,must,19,Not want
+P021,3-4,RMnpa,9,Not want
+P021,3-4,can,25,Not want
+P021,3-4,RMnpa,11,Want
+P020,3-4,must,20,Not want
+P020,3-4,can,25,Not want
+P020,3-4,must,2,Not want
+P020,3-4,Vnpa,8,Not want
+P020,3-4,Vnpa,10,Not want
+P020,3-4,RMnpa,3,Not want
+P020,3-4,RMnpa,15,Not want
+P020,3-4,RMnpa,12,Not want
+P020,3-4,RMnpa,9,Want
+P020,3-4,can,1,Not want
+P020,3-4,must,22,Not want
+P020,3-4,must,19,Not want
+P020,3-4,can,18,Not want
+P020,3-4,can,23,Not want
+P020,3-4,Vnpa,4,Not want
+P020,3-4,Vnpa,14,Not want
+P020,3-4,RMnpa,5,Want
+P020,3-4,RMnpa,11,Not want
+P020,3-4,must,17,Not want
+P020,3-4,can,21,Not want
+P020,3-4,must,24,Not want
+P020,3-4,Vnpa,13,Not want
+P020,3-4,Vnpa,7,Not want
+P020,3-4,can,16,Not want
+P032,3-4,can,23,Want
+P032,3-4,can,16,Not want
+P032,3-4,must,24,Not want
+P032,3-4,RMnpa,3,Not want
+P032,3-4,must,22,Not want
+P032,3-4,must,17,Not want
+P032,3-4,Vnpa,7,Want
+P032,3-4,can,1,Not want
+P032,3-4,can,21,Not want
+P032,3-4,RMnpa,15,Want
+P032,3-4,can,18,Want
+P032,3-4,Vnpa,13,Not want
+P032,3-4,must,20,Want
+P032,3-4,Vnpa,14,Want
+P032,3-4,can,25,Not want
+P032,3-4,must,19,Not want
+P032,3-4,RMnpa,5,Not want
+P032,3-4,must,2,Not want
+P032,3-4,RMnpa,9,Want
+P032,3-4,Vnpa,4,Not want
+P032,3-4,Vnpa,10,Not want
+P032,3-4,RMnpa,11,Not want
+P032,3-4,RMnpa,12,Not want
+P032,3-4,Vnpa,8,Not want
+P075,3-4,Vnpa,10,Not want
+P075,3-4,can,16,Want
+P075,3-4,can,23,Not want
+P075,3-4,Vnpa,13,Not want
+P075,3-4,can,18,Want
+P075,3-4,can,21,Want
+P075,3-4,RMnpa,15,Not want
+P075,3-4,must,24,Want
+P075,3-4,Vnpa,8,Not want
+P075,3-4,Vnpa,4,Want
+P075,3-4,RMnpa,3,Want
+P075,3-4,can,25,Want
+P075,3-4,RMnpa,11,Want
+P075,3-4,can,1,Not want
+P075,3-4,RMnpa,9,Want
+P075,3-4,must,19,Want
+P075,3-4,RMnpa,5,Want
+P075,3-4,must,17,Want
+P075,3-4,Vnpa,7,Want
+P075,3-4,Vnpa,14,Not want
+P075,3-4,must,20,Not want
+P075,3-4,must,22,Not want
+P075,3-4,RMnpa,12,Not want
+P075,3-4,must,2,Not want
+P062,3-4,RMnpa,12,Want
+P062,3-4,RMnpa,9,Want
+P062,3-4,must,24,Want
+P062,3-4,RMnpa,11,Want
+P062,3-4,Vnpa,14,Want
+P062,3-4,can,23,Want
+P062,3-4,must,19,Want
+P062,3-4,Vnpa,13,Want
+P062,3-4,RMnpa,15,Want
+P062,3-4,must,2,Want
+P062,3-4,RMnpa,5,Want
+P062,3-4,can,18,Want
+P062,3-4,must,22,Want
+P062,3-4,Vnpa,4,Want
+P062,3-4,can,16,Want
+P062,3-4,Vnpa,8,Want
+P062,3-4,can,1,Want
+P062,3-4,Vnpa,7,Want
+P062,3-4,must,20,Want
+P062,3-4,can,21,Want
+P062,3-4,can,25,Want
+P062,3-4,Vnpa,10,Want
+P062,3-4,must,17,Want
+P062,3-4,RMnpa,3,Want
+P042,3-4,Vnpa,14,Want
+P042,3-4,RMnpa,15,Want
+P042,3-4,can,23,Not want
+P042,3-4,can,16,Not want
+P042,3-4,Vnpa,13,Not want
+P042,3-4,must,20,Not want
+P042,3-4,RMnpa,11,Not want
+P042,3-4,Vnpa,8,Not want
+P042,3-4,RMnpa,12,Want
+P042,3-4,must,2,Not want
+P042,3-4,Vnpa,4,Not want
+P042,3-4,must,22,Not want
+P042,3-4,can,21,Want
+P042,3-4,Vnpa,7,Not want
+P042,3-4,Vnpa,10,Not want
+P042,3-4,RMnpa,5,Want
+P042,3-4,RMnpa,3,Not want
+P042,3-4,must,24,Not want
+P042,3-4,must,19,Not want
+P042,3-4,must,17,Not want
+P042,3-4,can,25,Not want
+P042,3-4,can,18,Not want
+P042,3-4,RMnpa,9,Want
+P042,3-4,can,1,Not want
+P041,3-4,RMnpa,11,Not want
+P041,3-4,can,18,Want
+P041,3-4,must,20,Not want
+P041,3-4,can,23,Not want
+P041,3-4,RMnpa,5,Not want
+P041,3-4,must,2,Not want
+P041,3-4,can,1,Not want
+P041,3-4,Vnpa,13,Not want
+P041,3-4,can,16,Not want
+P041,3-4,Vnpa,7,Want
+P041,3-4,RMnpa,9,Want
+P041,3-4,RMnpa,15,Want
+P041,3-4,Vnpa,10,Not want
+P041,3-4,Vnpa,14,Want
+P041,3-4,Vnpa,8,Want
+P041,3-4,can,21,Want
+P041,3-4,Vnpa,4,Not want
+P041,3-4,can,25,Want
+P041,3-4,must,24,Want
+P041,3-4,must,17,Not want
+P041,3-4,must,19,Want
+P041,3-4,RMnpa,3,Not want
+P041,3-4,RMnpa,12,Not want
+P041,3-4,must,22,Not want
+P038,3-4,can,23,Not want
+P038,3-4,can,18,Not want
+P038,3-4,can,21,Not want
+P038,3-4,can,25,Not want
+P038,3-4,Vnpa,8,Not want
+P038,3-4,Vnpa,7,Not want
+P038,3-4,RMnpa,15,Not want
+P038,3-4,RMnpa,9,Not want
+P038,3-4,RMnpa,3,Not want
+P038,3-4,Vnpa,10,Not want
+P038,3-4,must,19,Not want
+P038,3-4,must,17,Not want
+P038,3-4,RMnpa,5,Not want
+P038,3-4,can,1,Not want
+P038,3-4,can,16,Not want
+P038,3-4,must,24,Not want
+P038,3-4,Vnpa,14,Not want
+P038,3-4,Vnpa,4,Not want
+P038,3-4,RMnpa,11,Not want
+P038,3-4,RMnpa,12,Not want
+P038,3-4,must,20,Not want
+P038,3-4,Vnpa,13,Not want
+P038,3-4,must,2,Not want
+P038,3-4,must,22,Not want
+P036,3-4,can,18,Not want
+P036,3-4,can,21,Not want
+P036,3-4,Vnpa,4,Not want
+P036,3-4,must,24,Not want
+P036,3-4,RMnpa,3,Not want
+P036,3-4,can,23,Not want
+P036,3-4,RMnpa,11,Not want
+P036,3-4,RMnpa,12,Not want
+P036,3-4,RMnpa,5,Not want
+P036,3-4,RMnpa,15,Not want
+P036,3-4,Vnpa,7,Not want
+P036,3-4,Vnpa,10,Not want
+P036,3-4,can,25,Not want
+P036,3-4,Vnpa,13,Not want
+P036,3-4,Vnpa,14,Not want
+P036,3-4,must,2,Not want
+P036,3-4,Vnpa,8,Not want
+P036,3-4,must,17,Not want
+P036,3-4,can,16,Not want
+P036,3-4,RMnpa,9,Not want
+P036,3-4,must,22,Not want
+P036,3-4,must,19,Not want
+P036,3-4,must,20,Not want
+P036,3-4,can,1,Not want
+P073,3-4,RMnpa,11,Not want
+P073,3-4,can,16,Want
+P073,3-4,must,24,Want
+P073,3-4,Vnpa,4,Not want
+P073,3-4,must,19,Want
+P073,3-4,Vnpa,10,Want
+P073,3-4,must,17,Want
+P073,3-4,Vnpa,8,Want
+P073,3-4,can,21,Want
+P073,3-4,can,23,Want
+P073,3-4,RMnpa,12,Want
+P073,3-4,RMnpa,3,Want
+P073,3-4,RMnpa,15,Want
+P073,3-4,must,20,Want
+P073,3-4,can,18,Want
+P073,3-4,can,25,Want
+P073,3-4,RMnpa,9,Want
+P073,3-4,must,2,Not want
+P073,3-4,Vnpa,14,Want
+P073,3-4,RMnpa,5,Not want
+P073,3-4,Vnpa,7,Want
+P073,3-4,Vnpa,13,Not want
+P073,3-4,must,22,Not want
+P073,3-4,can,1,Want
+P037,3-4,can,21,Not want
+P037,3-4,can,1,Not want
+P037,3-4,Vnpa,8,Not want
+P037,3-4,Vnpa,10,Not want
+P037,3-4,RMnpa,11,Not want
+P037,3-4,Vnpa,13,Not want
+P037,3-4,RMnpa,3,Not want
+P037,3-4,Vnpa,14,Not want
+P037,3-4,can,18,Not want
+P037,3-4,RMnpa,5,Not want
+P037,3-4,must,24,Not want
+P037,3-4,must,17,Not want
+P037,3-4,must,2,Not want
+P037,3-4,Vnpa,4,Not want
+P037,3-4,must,19,Not want
+P037,3-4,can,25,Not want
+P037,3-4,RMnpa,9,Not want
+P037,3-4,RMnpa,15,Not want
+P037,3-4,Vnpa,7,Not want
+P037,3-4,can,23,Not want
+P037,3-4,must,20,Not want
+P037,3-4,can,16,Not want
+P037,3-4,must,22,Not want
+P037,3-4,RMnpa,12,Not want
+P046,4-5,must,17,Not want
+P046,4-5,must,19,Not want
+P046,4-5,must,20,Not want
+P046,4-5,RMnpa,15,Not want
+P046,4-5,must,22,Not want
+P046,4-5,can,21,Not want
+P046,4-5,RMnpa,9,Not want
+P046,4-5,can,23,Want
+P046,4-5,RMnpa,12,Not want
+P046,4-5,Vnpa,8,Not want
+P046,4-5,Vnpa,14,Not want
+P046,4-5,RMnpa,11,Not want
+P046,4-5,Vnpa,4,Not want
+P046,4-5,Vnpa,7,Not want
+P046,4-5,must,24,Not want
+P046,4-5,can,16,Want
+P046,4-5,can,1,Want
+P046,4-5,RMnpa,3,Want
+P046,4-5,Vnpa,10,Want
+P046,4-5,can,25,Want
+P046,4-5,must,2,Want
+P046,4-5,RMnpa,5,Want
+P046,4-5,Vnpa,13,Want
+P046,4-5,can,18,Want
+P018,4-5,must,2,Want
+P018,4-5,must,19,Want
+P018,4-5,RMnpa,12,Want
+P018,4-5,Vnpa,4,Want
+P018,4-5,must,17,Want
+P018,4-5,Vnpa,7,Want
+P018,4-5,Vnpa,14,Want
+P018,4-5,must,22,Want
+P018,4-5,Vnpa,8,Want
+P018,4-5,RMnpa,15,Want
+P018,4-5,must,24,Want
+P018,4-5,must,20,Want
+P018,4-5,RMnpa,5,Want
+P018,4-5,RMnpa,11,Want
+P018,4-5,can,23,Want
+P018,4-5,RMnpa,9,Want
+P018,4-5,RMnpa,3,Want
+P018,4-5,can,21,Want
+P018,4-5,Vnpa,10,Want
+P018,4-5,can,16,Want
+P018,4-5,can,1,Want
+P018,4-5,Vnpa,13,Want
+P018,4-5,can,18,Want
+P018,4-5,can,25,Want
+P056,4-5,Vnpa,10,Not want
+P056,4-5,RMnpa,12,Not want
+P056,4-5,can,21,Not want
+P056,4-5,RMnpa,15,Not want
+P056,4-5,RMnpa,3,Not want
+P056,4-5,Vnpa,8,Not want
+P056,4-5,must,2,Not want
+P056,4-5,can,18,Not want
+P056,4-5,must,22,Not want
+P056,4-5,RMnpa,11,Not want
+P056,4-5,must,20,Not want
+P056,4-5,RMnpa,5,Not want
+P056,4-5,must,19,Not want
+P056,4-5,must,24,Not want
+P056,4-5,Vnpa,4,Not want
+P056,4-5,Vnpa,7,Not want
+P056,4-5,Vnpa,13,Not want
+P056,4-5,can,1,Not want
+P056,4-5,RMnpa,9,Not want
+P056,4-5,can,16,Not want
+P056,4-5,Vnpa,14,Not want
+P056,4-5,can,25,Not want
+P056,4-5,can,23,Not want
+P056,4-5,must,17,Not want
+P004,4-5,RMnpa,12,Want
+P004,4-5,Vnpa,10,Want
+P004,4-5,must,24,Not want
+P004,4-5,can,1,Want
+P004,4-5,Vnpa,8,Want
+P004,4-5,RMnpa,3,Want
+P004,4-5,RMnpa,9,Want
+P004,4-5,must,20,Want
+P004,4-5,RMnpa,15,Want
+P004,4-5,can,16,Want
+P004,4-5,must,19,Not want
+P004,4-5,must,17,Want
+P004,4-5,Vnpa,13,Want
+P004,4-5,must,2,Not want
+P004,4-5,RMnpa,11,Want
+P004,4-5,Vnpa,7,Want
+P004,4-5,can,21,Want
+P004,4-5,can,23,Want
+P004,4-5,must,22,Not want
+P004,4-5,can,25,Not want
+P004,4-5,Vnpa,4,Want
+P004,4-5,can,18,Not want
+P004,4-5,RMnpa,5,Want
+P004,4-5,Vnpa,14,Want
+P025,4-5,must,17,Not want
+P025,4-5,RMnpa,15,Not want
+P025,4-5,can,16,Not want
+P025,4-5,can,1,Not want
+P025,4-5,Vnpa,13,Not want
+P025,4-5,must,22,Not want
+P025,4-5,Vnpa,10,Not want
+P025,4-5,RMnpa,9,Not want
+P025,4-5,must,24,Not want
+P025,4-5,Vnpa,7,Not want
+P025,4-5,Vnpa,14,Not want
+P025,4-5,RMnpa,11,Not want
+P025,4-5,RMnpa,5,Not want
+P025,4-5,must,19,Not want
+P025,4-5,RMnpa,12,Not want
+P025,4-5,must,2,Not want
+P025,4-5,can,23,Want
+P025,4-5,must,20,Not want
+P025,4-5,can,25,Not want
+P025,4-5,can,21,Not want
+P025,4-5,RMnpa,3,Not want
+P025,4-5,can,18,Not want
+P025,4-5,Vnpa,4,Not want
+P025,4-5,Vnpa,8,Not want
+P065,4-5,RMnpa,11,Not want
+P065,4-5,can,16,Not want
+P065,4-5,can,23,Not want
+P065,4-5,must,19,Not want
+P065,4-5,can,1,Not want
+P065,4-5,must,17,Not want
+P065,4-5,Vnpa,14,Not want
+P065,4-5,must,24,Not want
+P065,4-5,can,18,Not want
+P065,4-5,RMnpa,5,Not want
+P065,4-5,must,22,Not want
+P065,4-5,must,2,Not want
+P065,4-5,RMnpa,9,Not want
+P065,4-5,RMnpa,3,Not want
+P065,4-5,can,25,Not want
+P065,4-5,Vnpa,8,Not want
+P065,4-5,can,21,Not want
+P065,4-5,Vnpa,4,Not want
+P065,4-5,Vnpa,7,Not want
+P065,4-5,must,20,Not want
+P065,4-5,RMnpa,12,Not want
+P065,4-5,Vnpa,10,Not want
+P065,4-5,RMnpa,15,Not want
+P065,4-5,Vnpa,13,Not want
+P011,4-5,RMnpa,9,Not want
+P011,4-5,Vnpa,10,Not want
+P011,4-5,Vnpa,8,Not want
+P011,4-5,can,18,Not want
+P011,4-5,must,2,Not want
+P011,4-5,Vnpa,14,Not want
+P011,4-5,can,23,Want
+P011,4-5,can,16,Not want
+P011,4-5,Vnpa,7,Not want
+P011,4-5,must,19,Not want
+P011,4-5,can,1,Want
+P011,4-5,must,20,Not want
+P011,4-5,RMnpa,12,Not want
+P011,4-5,RMnpa,3,Not want
+P011,4-5,must,22,Not want
+P011,4-5,RMnpa,5,Not want
+P011,4-5,must,17,Not want
+P011,4-5,RMnpa,11,Not want
+P011,4-5,Vnpa,4,Not want
+P011,4-5,Vnpa,13,Not want
+P011,4-5,can,21,Not want
+P011,4-5,RMnpa,15,Not want
+P011,4-5,must,24,Not want
+P011,4-5,can,25,Not want
+P044,4-5,must,19,Not want
+P044,4-5,Vnpa,4,Not want
+P044,4-5,must,2,Not want
+P044,4-5,must,22,Not want
+P044,4-5,RMnpa,3,Not want
+P044,4-5,can,23,Not want
+P044,4-5,RMnpa,11,Not want
+P044,4-5,must,24,Not want
+P044,4-5,can,21,Want
+P044,4-5,must,20,Not want
+P044,4-5,RMnpa,12,Not want
+P044,4-5,Vnpa,13,Not want
+P044,4-5,RMnpa,15,Not want
+P044,4-5,Vnpa,14,Want
+P044,4-5,can,1,Want
+P044,4-5,Vnpa,10,Want
+P044,4-5,RMnpa,5,Want
+P044,4-5,must,17,Not want
+P044,4-5,Vnpa,7,Want
+P044,4-5,can,18,Want
+P044,4-5,can,16,Want
+P044,4-5,RMnpa,9,Want
+P044,4-5,can,25,Want
+P044,4-5,Vnpa,8,Want
+P019,4-5,RMnpa,11,Not want
+P019,4-5,Vnpa,7,Not want
+P019,4-5,must,24,Not want
+P019,4-5,Vnpa,4,Not want
+P019,4-5,must,19,Not want
+P019,4-5,RMnpa,12,Not want
+P019,4-5,Vnpa,13,Not want
+P019,4-5,must,2,Not want
+P019,4-5,RMnpa,9,Not want
+P019,4-5,Vnpa,14,Not want
+P019,4-5,Vnpa,10,Not want
+P019,4-5,can,25,Not want
+P019,4-5,Vnpa,8,Not want
+P019,4-5,can,1,Not want
+P019,4-5,must,20,Not want
+P019,4-5,can,23,Not want
+P019,4-5,can,16,Want
+P019,4-5,RMnpa,15,Not want
+P019,4-5,can,18,Not want
+P019,4-5,can,21,Not want
+P019,4-5,RMnpa,5,Not want
+P019,4-5,RMnpa,3,Not want
+P019,4-5,must,17,Not want
+P019,4-5,must,22,Not want
+P059,4-5,RMnpa,15,Want
+P059,4-5,can,16,Want
+P059,4-5,RMnpa,12,Want
+P059,4-5,can,21,Want
+P059,4-5,RMnpa,5,Want
+P059,4-5,must,2,Not want
+P059,4-5,must,20,Want
+P059,4-5,can,25,Want
+P059,4-5,Vnpa,13,Want
+P059,4-5,Vnpa,10,Want
+P059,4-5,Vnpa,14,Want
+P059,4-5,Vnpa,4,Want
+P059,4-5,Vnpa,7,Want
+P059,4-5,must,19,Want
+P059,4-5,must,24,Want
+P059,4-5,can,23,Want
+P059,4-5,can,18,Want
+P059,4-5,must,22,Want
+P059,4-5,RMnpa,3,Want
+P059,4-5,can,1,Want
+P059,4-5,must,17,Want
+P059,4-5,Vnpa,8,Not want
+P059,4-5,RMnpa,9,Want
+P059,4-5,RMnpa,11,Want
+P060,4-5,RMnpa,15,Not want
+P060,4-5,Vnpa,14,Not want
+P060,4-5,can,21,Want
+P060,4-5,RMnpa,9,Want
+P060,4-5,must,2,Not want
+P060,4-5,Vnpa,10,Not want
+P060,4-5,RMnpa,11,Not want
+P060,4-5,Vnpa,8,Want
+P060,4-5,must,17,Not want
+P060,4-5,RMnpa,12,Not want
+P060,4-5,must,22,Not want
+P060,4-5,can,18,Not want
+P060,4-5,RMnpa,3,Not want
+P060,4-5,can,1,Not want
+P060,4-5,must,19,Want
+P060,4-5,Vnpa,4,Want
+P060,4-5,can,23,Not want
+P060,4-5,can,16,Want
+P060,4-5,must,20,Not want
+P060,4-5,must,24,Want
+P060,4-5,RMnpa,5,Not want
+P060,4-5,can,25,Want
+P060,4-5,Vnpa,7,Not want
+P060,4-5,Vnpa,13,Want
+P034,4-5,must,19,Not want
+P034,4-5,Vnpa,8,Not want
+P034,4-5,RMnpa,12,Not want
+P034,4-5,Vnpa,14,Not want
+P034,4-5,Vnpa,4,Not want
+P034,4-5,Vnpa,10,Not want
+P034,4-5,Vnpa,7,Not want
+P034,4-5,must,17,Not want
+P034,4-5,can,23,Not want
+P034,4-5,must,20,Not want
+P034,4-5,must,2,Not want
+P034,4-5,can,1,Not want
+P034,4-5,must,22,Not want
+P034,4-5,RMnpa,11,Not want
+P034,4-5,can,25,Not want
+P034,4-5,RMnpa,5,Not want
+P034,4-5,RMnpa,9,Not want
+P034,4-5,RMnpa,15,Not want
+P034,4-5,RMnpa,3,Not want
+P034,4-5,can,21,Not want
+P034,4-5,must,24,Not want
+P034,4-5,Vnpa,13,Not want
+P034,4-5,can,16,Not want
+P034,4-5,can,18,Not want
+P033,4-5,can,25,Not want
+P033,4-5,RMnpa,5,Not want
+P033,4-5,Vnpa,4,Not want
+P033,4-5,must,2,Not want
+P033,4-5,RMnpa,11,Not want
+P033,4-5,Vnpa,8,Not want
+P033,4-5,can,21,Not want
+P033,4-5,must,24,Not want
+P033,4-5,RMnpa,9,Not want
+P033,4-5,RMnpa,3,Want
+P033,4-5,Vnpa,14,Not want
+P033,4-5,must,19,Not want
+P033,4-5,Vnpa,7,Want
+P033,4-5,can,16,Want
+P033,4-5,must,20,Not want
+P033,4-5,Vnpa,10,Want
+P033,4-5,can,1,Not want
+P033,4-5,can,23,Not want
+P033,4-5,Vnpa,13,Want
+P033,4-5,can,18,Want
+P033,4-5,must,17,Not want
+P033,4-5,RMnpa,15,Want
+P033,4-5,must,22,Not want
+P033,4-5,RMnpa,12,Not want
+P039,4-5,RMnpa,15,Want
+P039,4-5,can,21,Not want
+P039,4-5,can,16,Want
+P039,4-5,can,23,Not want
+P039,4-5,Vnpa,13,Not want
+P039,4-5,must,19,Want
+P039,4-5,must,2,Want
+P039,4-5,must,17,Not want
+P039,4-5,Vnpa,14,Not want
+P039,4-5,Vnpa,10,Not want
+P039,4-5,can,1,Want
+P039,4-5,RMnpa,9,Not want
+P039,4-5,RMnpa,5,Not want
+P039,4-5,RMnpa,3,Not want
+P039,4-5,Vnpa,8,Not want
+P039,4-5,can,25,Not want
+P039,4-5,RMnpa,11,Not want
+P039,4-5,must,20,Not want
+P039,4-5,must,24,Not want
+P039,4-5,must,22,Not want
+P039,4-5,Vnpa,7,Not want
+P039,4-5,Vnpa,4,Not want
+P039,4-5,can,18,Not want
+P039,4-5,RMnpa,12,Not want
+P054,4-5,must,17,Not want
+P054,4-5,can,23,Not want
+P054,4-5,Vnpa,4,Not want
+P054,4-5,Vnpa,13,Not want
+P054,4-5,must,20,Not want
+P054,4-5,can,16,Not want
+P054,4-5,must,2,Not want
+P054,4-5,RMnpa,12,Not want
+P054,4-5,RMnpa,3,Not want
+P054,4-5,RMnpa,11,Not want
+P054,4-5,Vnpa,10,Not want
+P054,4-5,RMnpa,5,Not want
+P054,4-5,Vnpa,14,Not want
+P054,4-5,Vnpa,7,Not want
+P054,4-5,must,19,Not want
+P054,4-5,can,18,Not want
+P054,4-5,RMnpa,9,Not want
+P054,4-5,can,1,Not want
+P054,4-5,RMnpa,15,Not want
+P054,4-5,can,21,Not want
+P054,4-5,can,25,Not want
+P054,4-5,must,22,Not want
+P054,4-5,Vnpa,8,Not want
+P054,4-5,must,24,Not want
+P040,4-5,RMnpa,15,Not want
+P040,4-5,can,16,Want
+P040,4-5,must,17,Not want
+P040,4-5,must,24,Not want
+P040,4-5,must,20,Not want
+P040,4-5,must,2,Not want
+P040,4-5,Vnpa,8,Not want
+P040,4-5,Vnpa,4,Not want
+P040,4-5,Vnpa,10,Not want
+P040,4-5,RMnpa,3,Not want
+P040,4-5,Vnpa,7,Not want
+P040,4-5,can,18,Not want
+P040,4-5,RMnpa,12,Not want
+P040,4-5,must,19,Not want
+P040,4-5,can,21,Want
+P040,4-5,RMnpa,11,Not want
+P040,4-5,can,23,Not want
+P040,4-5,Vnpa,14,Want
+P040,4-5,Vnpa,13,Not want
+P040,4-5,RMnpa,9,Not want
+P040,4-5,RMnpa,5,Not want
+P040,4-5,can,25,Not want
+P040,4-5,must,22,Not want
+P040,4-5,can,1,Not want
+P048,4-5,can,23,Want
+P048,4-5,must,24,Want
+P048,4-5,RMnpa,9,Want
+P048,4-5,must,19,Want
+P048,4-5,Vnpa,10,Want
+P048,4-5,must,17,Want
+P048,4-5,RMnpa,15,Want
+P048,4-5,Vnpa,8,Want
+P048,4-5,must,2,Not want
+P048,4-5,can,16,Want
+P048,4-5,must,20,Want
+P048,4-5,Vnpa,14,Want
+P048,4-5,can,1,Want
+P048,4-5,must,22,Want
+P048,4-5,RMnpa,11,Not want
+P048,4-5,can,18,Not want
+P048,4-5,RMnpa,12,Want
+P048,4-5,RMnpa,3,Want
+P048,4-5,can,21,Not want
+P048,4-5,Vnpa,13,Want
+P048,4-5,can,25,Not want
+P048,4-5,Vnpa,7,Not want
+P048,4-5,RMnpa,5,Want
+P048,4-5,Vnpa,4,Want
+P045,4-5,RMnpa,3,Not want
+P045,4-5,RMnpa,5,Not want
+P045,4-5,Vnpa,10,Not want
+P045,4-5,RMnpa,15,Not want
+P045,4-5,can,23,Not want
+P045,4-5,must,17,Not want
+P045,4-5,RMnpa,9,Not want
+P045,4-5,can,21,Not want
+P045,4-5,RMnpa,11,Not want
+P045,4-5,can,1,Not want
+P045,4-5,RMnpa,12,Not want
+P045,4-5,must,2,Not want
+P045,4-5,must,20,Not want
+P045,4-5,Vnpa,4,Not want
+P045,4-5,must,24,Not want
+P045,4-5,can,18,Not want
+P045,4-5,must,19,Not want
+P045,4-5,Vnpa,13,Not want
+P045,4-5,Vnpa,7,Not want
+P045,4-5,Vnpa,8,Not want
+P045,4-5,can,16,Not want
+P045,4-5,must,22,Not want
+P045,4-5,can,25,Not want
+P045,4-5,Vnpa,14,Not want
+P009,4-5,RMnpa,9,Want
+P009,4-5,RMnpa,12,Want
+P009,4-5,can,1,Want
+P009,4-5,Vnpa,13,Want
+P009,4-5,must,19,Want
+P009,4-5,Vnpa,10,Want
+P009,4-5,must,2,Not want
+P009,4-5,must,24,Not want
+P009,4-5,can,25,Not want
+P009,4-5,must,17,Not want
+P009,4-5,Vnpa,4,Want
+P009,4-5,RMnpa,15,Not want
+P009,4-5,RMnpa,5,Not want
+P009,4-5,can,21,Want
+P009,4-5,RMnpa,3,Want
+P009,4-5,must,20,Not want
+P009,4-5,can,16,Want
+P009,4-5,Vnpa,7,Want
+P009,4-5,Vnpa,14,Not want
+P009,4-5,RMnpa,11,Want
+P009,4-5,can,18,Not want
+P009,4-5,can,23,Want
+P009,4-5,Vnpa,8,Not want
+P009,4-5,must,22,Not want
+P027,4-5,can,16,Want
+P027,4-5,Vnpa,14,Not want
+P027,4-5,can,18,Want
+P027,4-5,Vnpa,7,Want
+P027,4-5,RMnpa,3,Want
+P027,4-5,Vnpa,4,Not want
+P027,4-5,must,19,Want
+P027,4-5,must,2,Want
+P027,4-5,must,24,Not want
+P027,4-5,must,22,Not want
+P027,4-5,RMnpa,15,Not want
+P027,4-5,RMnpa,5,Not want
+P027,4-5,must,17,Want
+P027,4-5,can,23,Want
+P027,4-5,Vnpa,13,Want
+P027,4-5,can,21,Not want
+P027,4-5,Vnpa,10,Want
+P027,4-5,RMnpa,9,Not want
+P027,4-5,can,25,Not want
+P027,4-5,must,20,Not want
+P027,4-5,can,1,Want
+P027,4-5,RMnpa,12,Want
+P027,4-5,RMnpa,11,Want
+P027,4-5,Vnpa,8,Not want
+P010,4-5,can,23,Want
+P010,4-5,RMnpa,12,Not want
+P010,4-5,RMnpa,9,Not want
+P010,4-5,can,25,Want
+P010,4-5,must,20,Not want
+P010,4-5,Vnpa,7,Want
+P010,4-5,must,22,Not want
+P010,4-5,can,16,Want
+P010,4-5,can,21,Want
+P010,4-5,must,17,Not want
+P010,4-5,RMnpa,3,Want
+P010,4-5,Vnpa,10,Want
+P010,4-5,Vnpa,8,Want
+P010,4-5,must,19,Not want
+P010,4-5,Vnpa,13,Want
+P010,4-5,Vnpa,4,Want
+P010,4-5,Vnpa,14,Not want
+P010,4-5,can,1,Want
+P010,4-5,must,24,Not want
+P010,4-5,RMnpa,11,Want
+P010,4-5,must,2,Not want
+P010,4-5,RMnpa,15,Not want
+P010,4-5,RMnpa,5,Want
+P010,4-5,can,18,Want
+P052,4-5,RMnpa,11,Not want
+P052,4-5,Vnpa,14,Want
+P052,4-5,can,1,Not want
+P052,4-5,Vnpa,13,Not want
+P052,4-5,must,22,Not want
+P052,4-5,must,19,Not want
+P052,4-5,can,16,Not want
+P052,4-5,must,2,Not want
+P052,4-5,RMnpa,12,Not want
+P052,4-5,Vnpa,8,Not want
+P052,4-5,must,17,Not want
+P052,4-5,can,21,Not want
+P052,4-5,Vnpa,7,Not want
+P052,4-5,must,24,Not want
+P052,4-5,RMnpa,15,Not want
+P052,4-5,must,20,Not want
+P052,4-5,can,18,Not want
+P052,4-5,Vnpa,10,Not want
+P052,4-5,RMnpa,5,Not want
+P052,4-5,can,25,Not want
+P052,4-5,Vnpa,4,Not want
+P052,4-5,can,23,Not want
+P052,4-5,RMnpa,9,Not want
+P052,4-5,RMnpa,3,Not want
+P023,4-5,can,21,Not want
+P023,4-5,RMnpa,12,Not want
+P023,4-5,can,23,Want
+P023,4-5,Vnpa,7,Want
+P023,4-5,can,1,Want
+P023,4-5,RMnpa,15,Not want
+P023,4-5,Vnpa,10,Not want
+P023,4-5,must,17,Not want
+P023,4-5,must,22,Want
+P023,4-5,RMnpa,11,Not want
+P023,4-5,Vnpa,13,Not want
+P023,4-5,must,19,Not want
+P023,4-5,can,16,Not want
+P023,4-5,Vnpa,14,Want
+P023,4-5,Vnpa,8,Want
+P023,4-5,RMnpa,9,Want
+P023,4-5,must,24,Want
+P023,4-5,must,20,Want
+P023,4-5,RMnpa,5,Not want
+P023,4-5,can,25,Not want
+P023,4-5,RMnpa,3,Not want
+P023,4-5,must,2,Not want
+P023,4-5,Vnpa,4,Not want
+P023,4-5,can,18,Want
+P012,4-5,must,17,Not want
+P012,4-5,Vnpa,14,Want
+P012,4-5,must,2,Not want
+P012,4-5,Vnpa,4,Not want
+P012,4-5,RMnpa,3,Not want
+P012,4-5,Vnpa,10,Not want
+P012,4-5,can,21,Not want
+P012,4-5,Vnpa,13,Not want
+P012,4-5,RMnpa,5,Not want
+P012,4-5,must,24,Not want
+P012,4-5,Vnpa,7,Not want
+P012,4-5,RMnpa,11,Not want
+P012,4-5,can,1,Not want
+P012,4-5,RMnpa,15,Not want
+P012,4-5,must,22,Not want
+P012,4-5,must,19,Not want
+P012,4-5,must,20,Not want
+P012,4-5,can,23,Not want
+P012,4-5,can,18,Not want
+P012,4-5,can,25,Not want
+P012,4-5,Vnpa,8,Want
+P012,4-5,can,16,Not want
+P012,4-5,RMnpa,9,Want
+P012,4-5,RMnpa,12,Not want
+P029,4-5,can,23,Want
+P029,4-5,must,17,Want
+P029,4-5,must,20,Want
+P029,4-5,RMnpa,5,Want
+P029,4-5,can,18,Want
+P029,4-5,RMnpa,9,Not want
+P029,4-5,Vnpa,8,Want
+P029,4-5,RMnpa,12,Not want
+P029,4-5,Vnpa,4,Want
+P029,4-5,RMnpa,15,Want
+P029,4-5,can,16,Want
+P029,4-5,can,21,Want
+P029,4-5,Vnpa,7,Want
+P029,4-5,must,2,Want
+P029,4-5,Vnpa,14,Want
+P029,4-5,RMnpa,11,Want
+P029,4-5,must,19,Want
+P029,4-5,Vnpa,13,Want
+P029,4-5,can,1,Want
+P029,4-5,must,22,Want
+P029,4-5,RMnpa,3,Want
+P029,4-5,can,25,Want
+P029,4-5,Vnpa,10,Want
+P029,4-5,must,24,Want
+P069,4-5,Vnpa,10,Not want
+P069,4-5,Vnpa,14,Want
+P069,4-5,RMnpa,5,Want
+P069,4-5,RMnpa,15,Want
+P069,4-5,can,1,Not want
+P069,4-5,RMnpa,11,Not want
+P069,4-5,must,22,Not want
+P069,4-5,must,2,Not want
+P069,4-5,RMnpa,12,Not want
+P069,4-5,Vnpa,13,Not want
+P069,4-5,RMnpa,3,Not want
+P069,4-5,can,25,Not want
+P069,4-5,must,20,Want
+P069,4-5,Vnpa,4,Want
+P069,4-5,RMnpa,9,Want
+P069,4-5,must,24,Want
+P069,4-5,must,17,Not want
+P069,4-5,Vnpa,7,Want
+P069,4-5,can,23,Want
+P069,4-5,can,16,Uncertain
+P069,4-5,can,21,Want
+P069,4-5,Vnpa,8,Want
+P069,4-5,must,19,Want
+P069,4-5,can,18,Want
+P070,4-5,Vnpa,14,Want
+P070,4-5,Vnpa,7,Want
+P070,4-5,RMnpa,15,Want
+P070,4-5,RMnpa,3,Want
+P070,4-5,Vnpa,4,Want
+P070,4-5,Vnpa,10,Want
+P070,4-5,Vnpa,13,Want
+P070,4-5,must,22,Not want
+P070,4-5,must,17,Not want
+P070,4-5,RMnpa,11,Want
+P070,4-5,Vnpa,8,Want
+P070,4-5,can,21,Not want
+P070,4-5,must,24,Not want
+P070,4-5,can,18,Not want
+P070,4-5,can,16,Want
+P070,4-5,can,1,Want
+P070,4-5,can,23,Want
+P070,4-5,must,2,Not want
+P070,4-5,must,20,Want
+P070,4-5,RMnpa,5,Want
+P070,4-5,RMnpa,12,Not want
+P070,4-5,must,19,Want
+P070,4-5,can,25,Not want
+P070,4-5,RMnpa,9,Uncertain
+P003,5-6,can,23,Want
+P003,5-6,Vnpa,14,Want
+P003,5-6,can,21,Want
+P003,5-6,Vnpa,13,Want
+P003,5-6,can,1,Want
+P003,5-6,can,25,Want
+P003,5-6,must,22,Not want
+P003,5-6,must,17,Not want
+P003,5-6,Vnpa,8,Want
+P003,5-6,Vnpa,7,Want
+P003,5-6,RMnpa,5,Uncertain
+P003,5-6,can,16,Want
+P003,5-6,Vnpa,4,Want
+P003,5-6,must,2,Not want
+P003,5-6,can,18,Want
+P003,5-6,must,19,Not want
+P003,5-6,RMnpa,3,Not want
+P003,5-6,must,24,Not want
+P003,5-6,RMnpa,15,Not want
+P003,5-6,RMnpa,12,Want
+P003,5-6,RMnpa,9,Not want
+P003,5-6,must,20,Not want
+P003,5-6,RMnpa,11,Not want
+P003,5-6,Vnpa,10,Not want
+P028,5-6,Vnpa,10,Not want
+P028,5-6,RMnpa,15,Not want
+P028,5-6,Vnpa,4,Not want
+P028,5-6,RMnpa,5,Not want
+P028,5-6,Vnpa,13,Not want
+P028,5-6,must,22,Not want
+P028,5-6,must,24,Not want
+P028,5-6,RMnpa,3,Not want
+P028,5-6,RMnpa,11,Not want
+P028,5-6,Vnpa,7,Not want
+P028,5-6,can,16,Want
+P028,5-6,Vnpa,14,Not want
+P028,5-6,RMnpa,9,Not want
+P028,5-6,can,21,Want
+P028,5-6,can,25,Want
+P028,5-6,must,20,Not want
+P028,5-6,Vnpa,8,Want
+P028,5-6,can,1,Want
+P028,5-6,can,18,Want
+P028,5-6,must,2,Not want
+P028,5-6,must,17,Not want
+P028,5-6,RMnpa,12,Not want
+P028,5-6,must,19,Not want
+P028,5-6,can,23,Want
+P013,5-6,must,20,Want
+P013,5-6,must,17,Not want
+P013,5-6,Vnpa,8,Not want
+P013,5-6,can,1,Not want
+P013,5-6,must,2,Not want
+P013,5-6,RMnpa,11,Not want
+P013,5-6,RMnpa,9,Not want
+P013,5-6,must,24,Not want
+P013,5-6,Vnpa,14,Not want
+P013,5-6,Vnpa,4,Not want
+P013,5-6,must,19,Not want
+P013,5-6,can,21,Want
+P013,5-6,Vnpa,7,Not want
+P013,5-6,can,16,Want
+P013,5-6,RMnpa,12,Not want
+P013,5-6,RMnpa,15,Not want
+P013,5-6,Vnpa,13,Not want
+P013,5-6,must,22,Not want
+P013,5-6,can,25,Not want
+P013,5-6,can,18,Not want
+P013,5-6,RMnpa,3,Not want
+P013,5-6,RMnpa,5,Not want
+P013,5-6,can,23,Not want
+P013,5-6,Vnpa,10,Not want
+P016,5-6,must,2,Want
+P016,5-6,must,19,Want
+P016,5-6,can,18,Want
+P016,5-6,Vnpa,8,Want
+P016,5-6,can,25,Want
+P016,5-6,can,21,Want
+P016,5-6,must,24,Want
+P016,5-6,must,17,Want
+P016,5-6,must,20,Want
+P016,5-6,RMnpa,3,Want
+P016,5-6,can,1,Want
+P016,5-6,Vnpa,14,Want
+P016,5-6,must,22,Want
+P016,5-6,RMnpa,9,Want
+P016,5-6,can,16,Want
+P016,5-6,RMnpa,11,Not want
+P016,5-6,Vnpa,13,Not want
+P016,5-6,Vnpa,7,Not want
+P016,5-6,Vnpa,4,Not want
+P016,5-6,Vnpa,10,Not want
+P016,5-6,can,23,Not want
+P016,5-6,RMnpa,15,Not want
+P016,5-6,RMnpa,5,Not want
+P016,5-6,RMnpa,12,Not want
+P049,5-6,must,2,Want
+P049,5-6,Vnpa,13,Want
+P049,5-6,can,18,Not want
+P049,5-6,Vnpa,7,Want
+P049,5-6,must,24,Want
+P049,5-6,RMnpa,5,Want
+P049,5-6,must,22,Want
+P049,5-6,Vnpa,14,Want
+P049,5-6,RMnpa,3,Want
+P049,5-6,Vnpa,8,Want
+P049,5-6,must,17,Want
+P049,5-6,RMnpa,15,Want
+P049,5-6,can,21,Want
+P049,5-6,Vnpa,4,Want
+P049,5-6,can,23,Want
+P049,5-6,RMnpa,12,Want
+P049,5-6,can,16,Want
+P049,5-6,can,25,Want
+P049,5-6,RMnpa,9,Want
+P049,5-6,RMnpa,11,Want
+P049,5-6,must,19,Want
+P049,5-6,can,1,Want
+P049,5-6,Vnpa,10,Want
+P049,5-6,must,20,Want
+P031,5-6,Vnpa,4,Want
+P031,5-6,can,1,Want
+P031,5-6,Vnpa,10,Want
+P031,5-6,must,24,Not want
+P031,5-6,must,20,Not want
+P031,5-6,can,21,Want
+P031,5-6,must,22,Not want
+P031,5-6,RMnpa,11,Not want
+P031,5-6,RMnpa,5,Not want
+P031,5-6,Vnpa,8,Want
+P031,5-6,Vnpa,13,Want
+P031,5-6,can,18,Want
+P031,5-6,Vnpa,14,Want
+P031,5-6,RMnpa,12,Want
+P031,5-6,must,2,Not want
+P031,5-6,RMnpa,3,Not want
+P031,5-6,can,16,Want
+P031,5-6,must,17,Not want
+P031,5-6,RMnpa,15,Not want
+P031,5-6,Vnpa,7,Want
+P031,5-6,can,23,Want
+P031,5-6,must,19,Not want
+P031,5-6,can,25,Want
+P031,5-6,RMnpa,9,Not want
+P007,5-6,RMnpa,9,Not want
+P007,5-6,RMnpa,5,Not want
+P007,5-6,Vnpa,7,Not want
+P007,5-6,must,17,Not want
+P007,5-6,Vnpa,10,Not want
+P007,5-6,can,23,Want
+P007,5-6,can,18,Not want
+P007,5-6,Vnpa,14,Not want
+P007,5-6,RMnpa,12,Want
+P007,5-6,RMnpa,15,Not want
+P007,5-6,can,21,Want
+P007,5-6,Vnpa,13,Not want
+P007,5-6,must,22,Not want
+P007,5-6,Vnpa,4,Not want
+P007,5-6,Vnpa,8,Not want
+P007,5-6,can,16,Want
+P007,5-6,must,19,Want
+P007,5-6,can,25,Not want
+P007,5-6,RMnpa,3,Not want
+P007,5-6,must,24,Not want
+P007,5-6,can,1,Want
+P007,5-6,RMnpa,11,Not want
+P007,5-6,must,20,Want
+P007,5-6,must,2,Not want
+P064,5-6,can,1,Not want
+P064,5-6,can,18,Want
+P064,5-6,must,19,Want
+P064,5-6,RMnpa,12,Not want
+P064,5-6,Vnpa,4,Not want
+P064,5-6,Vnpa,13,Not want
+P064,5-6,can,21,Want
+P064,5-6,Vnpa,8,Want
+P064,5-6,Vnpa,10,Want
+P064,5-6,Vnpa,7,Want
+P064,5-6,RMnpa,11,Not want
+P064,5-6,can,23,Want
+P064,5-6,can,16,Want
+P064,5-6,must,22,Want
+P064,5-6,must,17,Not want
+P064,5-6,must,24,Not want
+P064,5-6,RMnpa,5,Not want
+P064,5-6,Vnpa,14,Not want
+P064,5-6,RMnpa,15,Not want
+P064,5-6,must,20,Not want
+P064,5-6,RMnpa,9,Not want
+P064,5-6,must,2,Not want
+P064,5-6,can,25,Want
+P064,5-6,RMnpa,3,Not want
+P058,5-6,RMnpa,11,Not want
+P058,5-6,can,25,Not want
+P058,5-6,must,22,Not want
+P058,5-6,RMnpa,15,Not want
+P058,5-6,RMnpa,9,Not want
+P058,5-6,Vnpa,14,Not want
+P058,5-6,Vnpa,13,Not want
+P058,5-6,Vnpa,10,Not want
+P058,5-6,must,20,Not want
+P058,5-6,must,24,Not want
+P058,5-6,can,21,Not want
+P058,5-6,can,23,Want
+P058,5-6,can,1,Want
+P058,5-6,must,2,Not want
+P058,5-6,can,18,Want
+P058,5-6,must,17,Not want
+P058,5-6,Vnpa,4,Want
+P058,5-6,Vnpa,8,Not want
+P058,5-6,RMnpa,5,Not want
+P058,5-6,Vnpa,7,Not want
+P058,5-6,can,16,Want
+P058,5-6,must,19,Not want
+P058,5-6,RMnpa,3,Not want
+P058,5-6,RMnpa,12,Not want
+P024,5-6,can,18,Want
+P024,5-6,can,1,Want
+P024,5-6,Vnpa,4,Want
+P024,5-6,must,2,Want
+P024,5-6,Vnpa,10,Want
+P024,5-6,RMnpa,9,Want
+P024,5-6,must,22,Want
+P024,5-6,must,17,Want
+P024,5-6,Vnpa,8,Want
+P024,5-6,can,23,Want
+P024,5-6,Vnpa,14,Want
+P024,5-6,RMnpa,3,Want
+P024,5-6,RMnpa,15,Want
+P024,5-6,Vnpa,7,Want
+P024,5-6,RMnpa,12,Want
+P024,5-6,must,24,Want
+P024,5-6,can,16,Want
+P024,5-6,RMnpa,11,Want
+P024,5-6,must,19,Want
+P024,5-6,RMnpa,5,Want
+P024,5-6,must,20,Want
+P024,5-6,can,21,Want
+P024,5-6,Vnpa,13,Want
+P024,5-6,can,25,Want
+P050,5-6,can,1,Want
+P050,5-6,RMnpa,15,Want
+P050,5-6,Vnpa,13,Want
+P050,5-6,can,23,Want
+P050,5-6,can,25,Want
+P050,5-6,RMnpa,3,Want
+P050,5-6,RMnpa,11,Want
+P050,5-6,can,21,Want
+P050,5-6,must,22,Want
+P050,5-6,must,24,Want
+P050,5-6,Vnpa,14,Want
+P050,5-6,can,18,Want
+P050,5-6,RMnpa,12,Want
+P050,5-6,must,2,Want
+P050,5-6,must,17,Want
+P050,5-6,Vnpa,4,Want
+P050,5-6,must,20,Want
+P050,5-6,Vnpa,8,Want
+P050,5-6,RMnpa,5,Want
+P050,5-6,can,16,Want
+P050,5-6,Vnpa,7,Want
+P050,5-6,must,19,Want
+P050,5-6,Vnpa,10,Want
+P050,5-6,RMnpa,9,Want
+P005,5-6,can,21,Want
+P005,5-6,must,24,Want
+P005,5-6,must,2,Want
+P005,5-6,RMnpa,11,Want
+P005,5-6,RMnpa,15,Not want
+P005,5-6,can,1,Not want
+P005,5-6,must,22,Not want
+P005,5-6,Vnpa,7,Not want
+P005,5-6,must,17,Not want
+P005,5-6,RMnpa,3,Not want
+P005,5-6,RMnpa,5,Not want
+P005,5-6,can,16,Not want
+P005,5-6,Vnpa,10,Not want
+P005,5-6,Vnpa,4,Not want
+P005,5-6,can,18,Not want
+P005,5-6,can,23,Not want
+P005,5-6,RMnpa,9,Not want
+P005,5-6,Vnpa,14,Not want
+P005,5-6,must,19,Not want
+P005,5-6,Vnpa,8,Not want
+P005,5-6,RMnpa,12,Not want
+P005,5-6,must,20,Not want
+P005,5-6,can,25,Not want
+P005,5-6,Vnpa,13,Not want
+P051,5-6,RMnpa,11,Want
+P051,5-6,Vnpa,13,Not want
+P051,5-6,must,24,Want
+P051,5-6,must,17,Want
+P051,5-6,can,23,Want
+P051,5-6,Vnpa,4,Want
+P051,5-6,must,20,Want
+P051,5-6,RMnpa,12,Not want
+P051,5-6,RMnpa,9,Want
+P051,5-6,Vnpa,8,Want
+P051,5-6,Vnpa,10,Want
+P051,5-6,can,1,Want
+P051,5-6,RMnpa,5,Want
+P051,5-6,can,25,Want
+P051,5-6,must,22,Not want
+P051,5-6,can,21,Want
+P051,5-6,must,19,Not want
+P051,5-6,Vnpa,7,Want
+P051,5-6,RMnpa,15,Want
+P051,5-6,can,18,Want
+P051,5-6,Vnpa,14,Want
+P051,5-6,must,2,Not want
+P051,5-6,RMnpa,3,Want
+P051,5-6,can,16,Want
+P053,5-6,Vnpa,8,Want
+P053,5-6,Vnpa,10,Want
+P053,5-6,must,2,Not want
+P053,5-6,RMnpa,3,Not want
+P053,5-6,RMnpa,9,Want
+P053,5-6,Vnpa,4,Want
+P053,5-6,can,21,Want
+P053,5-6,must,22,Not want
+P053,5-6,RMnpa,11,Not want
+P053,5-6,must,20,Not want
+P053,5-6,Vnpa,13,Want
+P053,5-6,RMnpa,5,Not want
+P053,5-6,can,23,Want
+P053,5-6,RMnpa,15,Want
+P053,5-6,must,17,Not want
+P053,5-6,can,18,Want
+P053,5-6,RMnpa,12,Want
+P053,5-6,can,25,Want
+P053,5-6,can,1,Want
+P053,5-6,Vnpa,14,Want
+P053,5-6,must,24,Not want
+P053,5-6,can,16,Not want
+P053,5-6,must,19,Not want
+P053,5-6,Vnpa,7,Not want
+P006,5-6,must,24,Not want
+P006,5-6,Vnpa,7,Not want
+P006,5-6,RMnpa,3,Not want
+P006,5-6,Vnpa,14,Not want
+P006,5-6,RMnpa,9,Not want
+P006,5-6,can,18,Want
+P006,5-6,must,19,Not want
+P006,5-6,can,1,Want
+P006,5-6,RMnpa,12,Want
+P006,5-6,can,25,Want
+P006,5-6,Vnpa,8,Want
+P006,5-6,RMnpa,15,Want
+P006,5-6,RMnpa,5,Want
+P006,5-6,can,21,Want
+P006,5-6,RMnpa,11,Want
+P006,5-6,Vnpa,10,Not want
+P006,5-6,can,23,Not want
+P006,5-6,must,22,Not want
+P006,5-6,must,17,Not want
+P006,5-6,must,2,Want
+P006,5-6,must,20,Want
+P006,5-6,can,16,Want
+P006,5-6,Vnpa,13,Want
+P006,5-6,Vnpa,4,Want
+P002,5-6,Vnpa,10,Not want
+P002,5-6,RMnpa,3,Not want
+P002,5-6,must,19,Want
+P002,5-6,can,25,Not want
+P002,5-6,can,16,Not want
+P002,5-6,must,17,Not want
+P002,5-6,Vnpa,7,Not want
+P002,5-6,RMnpa,15,Not want
+P002,5-6,Vnpa,4,Not want
+P002,5-6,must,20,Not want
+P002,5-6,Vnpa,8,Not want
+P002,5-6,can,18,Not want
+P002,5-6,Vnpa,14,Not want
+P002,5-6,can,21,Not want
+P002,5-6,RMnpa,12,Not want
+P002,5-6,must,2,Not want
+P002,5-6,RMnpa,9,Not want
+P002,5-6,RMnpa,11,Not want
+P002,5-6,can,23,Not want
+P002,5-6,Vnpa,13,Not want
+P002,5-6,can,1,Not want
+P002,5-6,must,24,Not want
+P002,5-6,must,22,Not want
+P002,5-6,RMnpa,5,Not want
+P008,5-6,can,25,Want
+P008,5-6,Vnpa,8,Want
+P008,5-6,RMnpa,9,Want
+P008,5-6,RMnpa,12,Not want
+P008,5-6,must,19,Not want
+P008,5-6,must,20,Not want
+P008,5-6,can,23,Want
+P008,5-6,RMnpa,11,Not want
+P008,5-6,can,16,Want
+P008,5-6,must,2,Not want
+P008,5-6,Vnpa,7,Want
+P008,5-6,must,17,Not want
+P008,5-6,RMnpa,3,Not want
+P008,5-6,Vnpa,4,Want
+P008,5-6,RMnpa,15,Not want
+P008,5-6,can,18,Want
+P008,5-6,can,21,Want
+P008,5-6,can,1,Want
+P008,5-6,Vnpa,14,Want
+P008,5-6,RMnpa,5,Not want
+P008,5-6,Vnpa,13,Not want
+P008,5-6,Vnpa,10,Want
+P008,5-6,must,22,Not want
+P008,5-6,must,24,Not want
+P030,5-6,RMnpa,11,Not want
+P030,5-6,RMnpa,9,Not want
+P030,5-6,can,25,Want
+P030,5-6,Vnpa,4,Want
+P030,5-6,RMnpa,12,Not want
+P030,5-6,can,1,Want
+P030,5-6,must,19,Not want
+P030,5-6,RMnpa,15,Not want
+P030,5-6,can,16,Want
+P030,5-6,RMnpa,5,Not want
+P030,5-6,Vnpa,13,Not want
+P030,5-6,Vnpa,7,Not want
+P030,5-6,Vnpa,14,Not want
+P030,5-6,must,17,Not want
+P030,5-6,can,21,Want
+P030,5-6,must,24,Not want
+P030,5-6,must,20,Not want
+P030,5-6,must,22,Not want
+P030,5-6,Vnpa,10,Want
+P030,5-6,can,23,Want
+P030,5-6,Vnpa,8,Want
+P030,5-6,can,18,Want
+P030,5-6,must,2,Not want
+P030,5-6,RMnpa,3,Uncertain
+P026,5-6,RMnpa,9,Not want
+P026,5-6,RMnpa,5,Not want
+P026,5-6,Vnpa,4,Not want
+P026,5-6,Vnpa,14,Not want
+P026,5-6,must,19,Not want
+P026,5-6,can,18,Not want
+P026,5-6,can,1,Not want
+P026,5-6,can,21,Not want
+P026,5-6,must,22,Not want
+P026,5-6,can,16,Not want
+P026,5-6,can,25,Not want
+P026,5-6,must,24,Not want
+P026,5-6,can,23,Not want
+P026,5-6,must,20,Want
+P026,5-6,RMnpa,15,Not want
+P026,5-6,RMnpa,3,Not want
+P026,5-6,Vnpa,7,Not want
+P026,5-6,must,2,Not want
+P026,5-6,Vnpa,8,Not want
+P026,5-6,Vnpa,13,Not want
+P026,5-6,must,17,Not want
+P026,5-6,Vnpa,10,Not want
+P026,5-6,RMnpa,12,Not want
+P026,5-6,RMnpa,11,Not want
+P017,5-6,RMnpa,12,Want
+P017,5-6,Vnpa,13,Want
+P017,5-6,can,1,Want
+P017,5-6,can,18,Want
+P017,5-6,must,2,Not want
+P017,5-6,can,25,Want
+P017,5-6,Vnpa,10,Want
+P017,5-6,can,16,Want
+P017,5-6,Vnpa,7,Want
+P017,5-6,Vnpa,4,Want
+P017,5-6,must,20,Not want
+P017,5-6,Vnpa,14,Want
+P017,5-6,must,17,Not want
+P017,5-6,RMnpa,9,Want
+P017,5-6,RMnpa,11,Want
+P017,5-6,can,21,Want
+P017,5-6,Vnpa,8,Want
+P017,5-6,RMnpa,15,Not want
+P017,5-6,must,24,Not want
+P017,5-6,RMnpa,3,Not want
+P017,5-6,can,23,Want
+P017,5-6,must,19,Not want
+P017,5-6,must,22,Not want
+P017,5-6,RMnpa,5,Want
+P014,5-6,RMnpa,12,Not want
+P014,5-6,RMnpa,5,Not want
+P014,5-6,can,21,Want
+P014,5-6,must,2,Not want
+P014,5-6,must,19,Not want
+P014,5-6,RMnpa,11,Want
+P014,5-6,must,20,Not want
+P014,5-6,Vnpa,7,Not want
+P014,5-6,can,25,Want
+P014,5-6,RMnpa,3,Not want
+P014,5-6,can,23,Not want
+P014,5-6,must,24,Not want
+P014,5-6,must,22,Want
+P014,5-6,RMnpa,9,Not want
+P014,5-6,can,18,Want
+P014,5-6,RMnpa,15,Want
+P014,5-6,Vnpa,4,Want
+P014,5-6,Vnpa,10,Want
+P014,5-6,Vnpa,13,Not want
+P014,5-6,can,16,Want
+P014,5-6,Vnpa,8,Want
+P014,5-6,can,1,Want
+P014,5-6,must,17,Not want
+P014,5-6,Vnpa,14,Want
+P001,5-6,RMnpa,15,Not want
+P001,5-6,can,21,Want
+P001,5-6,Vnpa,7,Not want
+P001,5-6,can,18,Want
+P001,5-6,must,22,Not want
+P001,5-6,must,19,Not want
+P001,5-6,must,24,Not want
+P001,5-6,Vnpa,4,Not want
+P001,5-6,must,20,Not want
+P001,5-6,can,1,Want
+P001,5-6,can,23,Want
+P001,5-6,can,25,Want
+P001,5-6,Vnpa,8,Not want
+P001,5-6,RMnpa,3,Not want
+P001,5-6,RMnpa,9,Not want
+P001,5-6,Vnpa,10,Want
+P001,5-6,Vnpa,13,Not want
+P001,5-6,RMnpa,11,Not want
+P001,5-6,RMnpa,12,Not want
+P001,5-6,RMnpa,5,Not want
+P001,5-6,Vnpa,14,Not want
+P001,5-6,can,16,Want
+P001,5-6,must,17,Not want
+P001,5-6,must,2,Not want
+P071,5-6,can,16,Want
+P071,5-6,Vnpa,8,Want
+P071,5-6,Vnpa,13,Want
+P071,5-6,RMnpa,9,Want
+P071,5-6,Vnpa,7,Want
+P071,5-6,can,23,Want
+P071,5-6,can,25,Want
+P071,5-6,must,17,Not want
+P071,5-6,Vnpa,10,Want
+P071,5-6,can,1,Want
+P071,5-6,RMnpa,3,Want
+P071,5-6,must,20,Not want
+P071,5-6,Vnpa,4,Want
+P071,5-6,can,21,Want
+P071,5-6,can,18,Want
+P071,5-6,RMnpa,5,Want
+P071,5-6,must,24,Not want
+P071,5-6,RMnpa,11,Want
+P071,5-6,Vnpa,14,Want
+P071,5-6,RMnpa,15,Want
+P071,5-6,RMnpa,12,Not want
+P071,5-6,must,2,Not want
+P071,5-6,must,19,Not want
+P071,5-6,must,22,Not want
+P072,5-6,must,20,Not want
+P072,5-6,RMnpa,9,Want
+P072,5-6,RMnpa,11,Want
+P072,5-6,must,19,Want
+P072,5-6,Vnpa,13,Want
+P072,5-6,Vnpa,10,Want
+P072,5-6,must,22,Not want
+P072,5-6,Vnpa,14,Want
+P072,5-6,can,1,Want
+P072,5-6,Vnpa,4,Want
+P072,5-6,can,23,Want
+P072,5-6,RMnpa,15,Want
+P072,5-6,RMnpa,5,Want
+P072,5-6,RMnpa,3,Want
+P072,5-6,Vnpa,8,Want
+P072,5-6,must,17,Want
+P072,5-6,can,16,Want
+P072,5-6,must,24,Not want
+P072,5-6,RMnpa,12,Not want
+P072,5-6,can,18,Want
+P072,5-6,can,25,Want
+P072,5-6,must,2,Not want
+P072,5-6,Vnpa,7,Want
+P072,5-6,can,21,Want
+P015,5-6,must,2,Not want
+P015,5-6,Vnpa,10,Want
+P015,5-6,RMnpa,15,Not want
+P015,5-6,RMnpa,5,Want
+P015,5-6,RMnpa,9,Not want
+P015,5-6,can,21,Want
+P015,5-6,can,23,Want
+P015,5-6,must,19,Want
+P015,5-6,RMnpa,12,Want
+P015,5-6,can,1,Want
+P015,5-6,can,25,Want
+P015,5-6,Vnpa,8,Want
+P015,5-6,can,18,Want
+P015,5-6,Vnpa,14,Want
+P015,5-6,Vnpa,13,Not want
+P015,5-6,RMnpa,3,Not want
+P015,5-6,Vnpa,4,Want
+P015,5-6,must,22,Not want
+P015,5-6,must,20,Want
+P015,5-6,can,16,Not want
+P015,5-6,Vnpa,7,Want
+P015,5-6,must,24,Not want
+P015,5-6,must,17,Not want
+P015,5-6,RMnpa,11,Not want
+P057,5-6,RMnpa,12,Not want
+P057,5-6,Vnpa,8,Want
+P057,5-6,Vnpa,14,Want
+P057,5-6,must,19,Not want
+P057,5-6,RMnpa,9,Want
+P057,5-6,RMnpa,15,Not want
+P057,5-6,RMnpa,11,Not want
+P057,5-6,Vnpa,4,Not want
+P057,5-6,can,23,Want
+P057,5-6,can,18,Want
+P057,5-6,must,17,Not want
+P057,5-6,must,2,Not want
+P057,5-6,RMnpa,3,Not want
+P057,5-6,can,1,Want
+P057,5-6,must,22,Not want
+P057,5-6,must,24,Not want
+P057,5-6,RMnpa,5,Not want
+P057,5-6,Vnpa,7,Want
+P057,5-6,can,21,Want
+P057,5-6,can,25,Want
+P057,5-6,must,20,Not want
+P057,5-6,Vnpa,10,Want
+P057,5-6,can,16,Want
+P057,5-6,Vnpa,13,Want
+P076,Adults,Vnpa,13,Not want
+P076,Adults,must,19,Not want
+P076,Adults,RMnpa,12,Not want
+P076,Adults,Vnpa,10,Want
+P076,Adults,can,23,Want
+P076,Adults,must,17,Not want
+P076,Adults,RMnpa,15,Not want
+P076,Adults,can,18,Want
+P076,Adults,must,22,Not want
+P076,Adults,can,25,Want
+P076,Adults,must,2,Not want
+P076,Adults,RMnpa,9,Not want
+P076,Adults,Vnpa,4,Want
+P076,Adults,can,21,Want
+P076,Adults,Vnpa,14,Not want
+P076,Adults,can,16,Want
+P076,Adults,Vnpa,8,Not want
+P076,Adults,must,20,Not want
+P076,Adults,RMnpa,3,Not want
+P076,Adults,must,24,Not want
+P076,Adults,can,1,Want
+P076,Adults,Vnpa,7,Want
+P076,Adults,RMnpa,11,Not want
+P076,Adults,RMnpa,5,Not want
+P077,Adults,RMnpa,9,Not want
+P077,Adults,must,19,Not want
+P077,Adults,Vnpa,10,Want
+P077,Adults,RMnpa,15,Not want
+P077,Adults,must,20,Not want
+P077,Adults,can,1,Want
+P077,Adults,must,2,Not want
+P077,Adults,can,25,Want
+P077,Adults,Vnpa,4,Want
+P077,Adults,RMnpa,5,Not want
+P077,Adults,Vnpa,13,Want
+P077,Adults,must,22,Not want
+P077,Adults,RMnpa,11,Not want
+P077,Adults,Vnpa,14,Want
+P077,Adults,must,24,Not want
+P077,Adults,Vnpa,8,Want
+P077,Adults,can,16,Want
+P077,Adults,RMnpa,12,Not want
+P077,Adults,can,21,Want
+P077,Adults,can,23,Want
+P077,Adults,must,17,Not want
+P077,Adults,RMnpa,3,Not want
+P077,Adults,can,18,Want
+P077,Adults,Vnpa,7,Want
+P078,Adults,can,21,Want
+P078,Adults,can,16,Want
+P078,Adults,RMnpa,3,Not want
+P078,Adults,can,25,Want
+P078,Adults,RMnpa,15,Not want
+P078,Adults,Vnpa,14,Not want
+P078,Adults,Vnpa,7,Want
+P078,Adults,RMnpa,11,Not want
+P078,Adults,can,1,Want
+P078,Adults,must,2,Not want
+P078,Adults,can,23,Want
+P078,Adults,must,20,Not want
+P078,Adults,must,17,Not want
+P078,Adults,RMnpa,9,Want
+P078,Adults,RMnpa,5,Not want
+P078,Adults,Vnpa,4,Not want
+P078,Adults,Vnpa,8,Want
+P078,Adults,must,24,Not want
+P078,Adults,Vnpa,13,Want
+P078,Adults,RMnpa,12,Not want
+P078,Adults,must,22,Not want
+P078,Adults,must,19,Not want
+P078,Adults,Vnpa,10,Want
+P078,Adults,can,18,Want
+P079,Adults,RMnpa,3,Not want
+P079,Adults,Vnpa,8,Want
+P079,Adults,can,21,Want
+P079,Adults,Vnpa,7,Want
+P079,Adults,can,25,Want
+P079,Adults,RMnpa,12,Not want
+P079,Adults,can,18,Want
+P079,Adults,must,2,Not want
+P079,Adults,Vnpa,4,Want
+P079,Adults,RMnpa,5,Not want
+P079,Adults,Vnpa,14,Want
+P079,Adults,must,19,Not want
+P079,Adults,must,20,Not want
+P079,Adults,RMnpa,11,Not want
+P079,Adults,must,22,Not want
+P079,Adults,RMnpa,9,Not want
+P079,Adults,can,1,Want
+P079,Adults,Vnpa,13,Want
+P079,Adults,can,16,Want
+P079,Adults,can,23,Want
+P079,Adults,must,24,Not want
+P079,Adults,Vnpa,10,Want
+P079,Adults,must,17,Not want
+P079,Adults,RMnpa,15,Not want
+P080,Adults,can,21,Want
+P080,Adults,must,24,Not want
+P080,Adults,Vnpa,10,Want
+P080,Adults,Vnpa,7,Want
+P080,Adults,RMnpa,15,Not want
+P080,Adults,Vnpa,4,Want
+P080,Adults,must,22,Not want
+P080,Adults,Vnpa,8,Want
+P080,Adults,can,25,Want
+P080,Adults,Vnpa,14,Want
+P080,Adults,RMnpa,3,Not want
+P080,Adults,RMnpa,9,Not want
+P080,Adults,must,17,Not want
+P080,Adults,RMnpa,12,Not want
+P080,Adults,can,16,Want
+P080,Adults,RMnpa,11,Not want
+P080,Adults,must,20,Not want
+P080,Adults,can,1,Want
+P080,Adults,must,2,Not want
+P080,Adults,Vnpa,13,Want
+P080,Adults,RMnpa,5,Not want
+P080,Adults,must,19,Not want
+P080,Adults,can,23,Want
+P080,Adults,can,18,Want
+P081,Adults,Vnpa,14,Not want
+P081,Adults,Vnpa,10,Not want
+P081,Adults,Vnpa,8,Not want
+P081,Adults,must,19,Not want
+P081,Adults,can,18,Want
+P081,Adults,must,20,Not want
+P081,Adults,can,25,Want
+P081,Adults,RMnpa,11,Not want
+P081,Adults,Vnpa,7,Not want
+P081,Adults,can,16,Want
+P081,Adults,must,22,Not want
+P081,Adults,can,23,Want
+P081,Adults,Vnpa,13,Not want
+P081,Adults,RMnpa,12,Not want
+P081,Adults,can,1,Want
+P081,Adults,Vnpa,4,Not want
+P081,Adults,can,21,Want
+P081,Adults,RMnpa,15,Not want
+P081,Adults,RMnpa,3,Not want
+P081,Adults,must,24,Not want
+P081,Adults,must,17,Not want
+P081,Adults,RMnpa,9,Not want
+P081,Adults,RMnpa,5,Not want
+P081,Adults,must,2,Not want
+P082,Adults,Vnpa,7,Uncertain
+P082,Adults,RMnpa,12,Not want
+P082,Adults,Vnpa,14,Want
+P082,Adults,can,18,Want
+P082,Adults,can,21,Want
+P082,Adults,RMnpa,5,Not want
+P082,Adults,RMnpa,9,Uncertain
+P082,Adults,can,25,Want
+P082,Adults,Vnpa,13,Want
+P082,Adults,must,17,Not want
+P082,Adults,Vnpa,10,Want
+P082,Adults,must,20,Not want
+P082,Adults,can,23,Want
+P082,Adults,must,2,Not want
+P082,Adults,RMnpa,11,Not want
+P082,Adults,must,22,Not want
+P082,Adults,RMnpa,3,Not want
+P082,Adults,RMnpa,15,Not want
+P082,Adults,Vnpa,4,Want
+P082,Adults,Vnpa,8,Want
+P082,Adults,must,19,Not want
+P082,Adults,must,24,Not want
+P082,Adults,can,16,Want
+P082,Adults,can,1,Want
+P083,Adults,must,2,Not want
+P083,Adults,must,20,Not want
+P083,Adults,can,23,Not want
+P083,Adults,RMnpa,3,Want
+P083,Adults,RMnpa,9,Not want
+P083,Adults,can,18,Want
+P083,Adults,Vnpa,10,Want
+P083,Adults,Vnpa,8,Want
+P083,Adults,must,22,Not want
+P083,Adults,can,25,Want
+P083,Adults,can,1,Want
+P083,Adults,must,24,Not want
+P083,Adults,RMnpa,5,Want
+P083,Adults,RMnpa,12,Want
+P083,Adults,RMnpa,11,Want
+P083,Adults,can,16,Want
+P083,Adults,Vnpa,14,Want
+P083,Adults,can,21,Want
+P083,Adults,Vnpa,13,Want
+P083,Adults,must,17,Not want
+P083,Adults,RMnpa,15,Not want
+P083,Adults,Vnpa,4,Not want
+P083,Adults,Vnpa,7,Want
+P083,Adults,must,19,Not want
+P084,Adults,must,24,Not want
+P084,Adults,RMnpa,11,Not want
+P084,Adults,can,1,Want
+P084,Adults,RMnpa,12,Not want
+P084,Adults,can,23,Want
+P084,Adults,must,20,Not want
+P084,Adults,Vnpa,4,Want
+P084,Adults,must,17,Not want
+P084,Adults,can,21,Want
+P084,Adults,Vnpa,8,Not want
+P084,Adults,can,25,Want
+P084,Adults,Vnpa,10,Not want
+P084,Adults,must,19,Not want
+P084,Adults,RMnpa,15,Not want
+P084,Adults,Vnpa,13,Not want
+P084,Adults,RMnpa,3,Not want
+P084,Adults,must,2,Not want
+P084,Adults,must,22,Not want
+P084,Adults,can,18,Want
+P084,Adults,Vnpa,7,Not want
+P084,Adults,RMnpa,9,Not want
+P084,Adults,RMnpa,5,Not want
+P084,Adults,can,16,Want
+P084,Adults,Vnpa,14,Not want
+P085,Adults,Vnpa,8,Want
+P085,Adults,can,16,Want
+P085,Adults,Vnpa,4,Want
+P085,Adults,must,22,Not want
+P085,Adults,can,18,Want
+P085,Adults,RMnpa,5,Not want
+P085,Adults,must,17,Not want
+P085,Adults,RMnpa,15,Not want
+P085,Adults,must,19,Not want
+P085,Adults,RMnpa,12,Not want
+P085,Adults,must,24,Not want
+P085,Adults,Vnpa,7,Want
+P085,Adults,Vnpa,14,Want
+P085,Adults,RMnpa,11,Not want
+P085,Adults,can,1,Want
+P085,Adults,can,21,Want
+P085,Adults,Vnpa,10,Want
+P085,Adults,must,20,Not want
+P085,Adults,RMnpa,9,Not want
+P085,Adults,can,23,Want
+P085,Adults,RMnpa,3,Not want
+P085,Adults,must,2,Not want
+P085,Adults,can,25,Want
+P085,Adults,Vnpa,13,Want
+P086,Adults,must,2,Not want
+P086,Adults,Vnpa,13,Want
+P086,Adults,RMnpa,11,Not want
+P086,Adults,can,1,Want
+P086,Adults,must,22,Not want
+P086,Adults,Vnpa,14,Want
+P086,Adults,must,24,Not want
+P086,Adults,can,16,Want
+P086,Adults,Vnpa,4,Want
+P086,Adults,RMnpa,15,Not want
+P086,Adults,RMnpa,9,Not want
+P086,Adults,can,21,Want
+P086,Adults,Vnpa,10,Want
+P086,Adults,RMnpa,5,Not want
+P086,Adults,Vnpa,8,Want
+P086,Adults,must,17,Not want
+P086,Adults,can,23,Want
+P086,Adults,RMnpa,12,Not want
+P086,Adults,Vnpa,7,Want
+P086,Adults,can,18,Want
+P086,Adults,can,25,Want
+P086,Adults,RMnpa,3,Not want
+P086,Adults,must,20,Not want
+P086,Adults,must,19,Not want
+P087,Adults,Vnpa,7,Want
+P087,Adults,Vnpa,8,Want
+P087,Adults,must,19,Want
+P087,Adults,can,1,Want
+P087,Adults,Vnpa,4,Want
+P087,Adults,RMnpa,15,Not want
+P087,Adults,can,18,Want
+P087,Adults,can,21,Want
+P087,Adults,can,23,Want
+P087,Adults,RMnpa,11,Not want
+P087,Adults,Vnpa,14,Not want
+P087,Adults,RMnpa,12,Not want
+P087,Adults,must,20,Not want
+P087,Adults,must,24,Not want
+P087,Adults,must,17,Not want
+P087,Adults,Vnpa,13,Not want
+P087,Adults,must,22,Not want
+P087,Adults,RMnpa,3,Not want
+P087,Adults,Vnpa,10,Not want
+P087,Adults,can,16,Want
+P087,Adults,RMnpa,5,Not want
+P087,Adults,must,2,Not want
+P087,Adults,RMnpa,9,Not want
+P087,Adults,can,25,Want
+P088,Adults,must,24,Not want
+P088,Adults,must,17,Not want
+P088,Adults,Vnpa,7,Want
+P088,Adults,RMnpa,9,Not want
+P088,Adults,Vnpa,10,Want
+P088,Adults,RMnpa,15,Not want
+P088,Adults,RMnpa,12,Not want
+P088,Adults,must,22,Not want
+P088,Adults,must,20,Not want
+P088,Adults,RMnpa,3,Not want
+P088,Adults,Vnpa,8,Want
+P088,Adults,Vnpa,13,Want
+P088,Adults,can,18,Want
+P088,Adults,can,23,Want
+P088,Adults,can,25,Want
+P088,Adults,can,1,Want
+P088,Adults,must,19,Not want
+P088,Adults,RMnpa,5,Not want
+P088,Adults,can,21,Want
+P088,Adults,Vnpa,14,Want
+P088,Adults,can,16,Want
+P088,Adults,must,2,Not want
+P088,Adults,Vnpa,4,Want
+P088,Adults,RMnpa,11,Not want
+P089,Adults,Vnpa,13,Want
+P089,Adults,Vnpa,10,Want
+P089,Adults,can,16,Want
+P089,Adults,RMnpa,5,Not want
+P089,Adults,must,24,Not want
+P089,Adults,must,17,Not want
+P089,Adults,Vnpa,14,Want
+P089,Adults,can,1,Want
+P089,Adults,RMnpa,15,Not want
+P089,Adults,RMnpa,3,Not want
+P089,Adults,must,20,Not want
+P089,Adults,Vnpa,7,Want
+P089,Adults,can,21,Want
+P089,Adults,can,25,Want
+P089,Adults,must,19,Not want
+P089,Adults,Vnpa,4,Want
+P089,Adults,can,18,Want
+P089,Adults,RMnpa,11,Not want
+P089,Adults,RMnpa,12,Not want
+P089,Adults,must,22,Not want
+P089,Adults,RMnpa,9,Not want
+P089,Adults,Vnpa,8,Want
+P089,Adults,must,2,Not want
+P089,Adults,can,23,Want
+P090,Adults,Vnpa,13,Want
+P090,Adults,must,2,Not want
+P090,Adults,RMnpa,9,Not want
+P090,Adults,must,19,Not want
+P090,Adults,can,18,Want
+P090,Adults,Vnpa,10,Want
+P090,Adults,Vnpa,14,Want
+P090,Adults,RMnpa,12,Not want
+P090,Adults,RMnpa,15,Not want
+P090,Adults,must,22,Not want
+P090,Adults,RMnpa,11,Want
+P090,Adults,can,21,Want
+P090,Adults,Vnpa,8,Want
+P090,Adults,RMnpa,3,Not want
+P090,Adults,can,25,Want
+P090,Adults,can,23,Want
+P090,Adults,must,17,Not want
+P090,Adults,can,16,Want
+P090,Adults,must,24,Not want
+P090,Adults,Vnpa,4,Want
+P090,Adults,must,20,Not want
+P090,Adults,Vnpa,7,Want
+P090,Adults,can,1,Want
+P090,Adults,RMnpa,5,Not want
+P091,Adults,must,2,Not want
+P091,Adults,must,24,Not want
+P091,Adults,Vnpa,7,Want
+P091,Adults,can,25,Want
+P091,Adults,must,20,Not want
+P091,Adults,Vnpa,14,Want
+P091,Adults,can,21,Want
+P091,Adults,RMnpa,12,Not want
+P091,Adults,RMnpa,9,Not want
+P091,Adults,RMnpa,5,Not want
+P091,Adults,must,17,Not want
+P091,Adults,can,16,Want
+P091,Adults,Vnpa,4,Want
+P091,Adults,RMnpa,3,Not want
+P091,Adults,RMnpa,11,Not want
+P091,Adults,Vnpa,10,Want
+P091,Adults,Vnpa,8,Want
+P091,Adults,Vnpa,13,Want
+P091,Adults,must,19,Not want
+P091,Adults,RMnpa,15,Not want
+P091,Adults,must,22,Not want
+P091,Adults,can,23,Want
+P091,Adults,can,18,Want
+P091,Adults,can,1,Want
+P092,Adults,can,18,Want
+P092,Adults,Vnpa,14,Want
+P092,Adults,RMnpa,5,Not want
+P092,Adults,RMnpa,11,Not want
+P092,Adults,RMnpa,12,Not want
+P092,Adults,must,20,Not want
+P092,Adults,Vnpa,7,Want
+P092,Adults,RMnpa,3,Not want
+P092,Adults,can,1,Want
+P092,Adults,must,19,Not want
+P092,Adults,can,16,Want
+P092,Adults,Vnpa,4,Want
+P092,Adults,Vnpa,10,Want
+P092,Adults,RMnpa,15,Not want
+P092,Adults,can,23,Want
+P092,Adults,must,2,Not want
+P092,Adults,Vnpa,13,Want
+P092,Adults,RMnpa,9,Not want
+P092,Adults,can,21,Want
+P092,Adults,can,25,Want
+P092,Adults,Vnpa,8,Want
+P092,Adults,must,17,Not want
+P092,Adults,must,22,Not want
+P092,Adults,must,24,Not want
+P093,Adults,Vnpa,7,Want
+P093,Adults,can,23,Want
+P093,Adults,Vnpa,10,Want
+P093,Adults,must,22,Not want
+P093,Adults,can,1,Want
+P093,Adults,must,2,Not want
+P093,Adults,RMnpa,3,Not want
+P093,Adults,RMnpa,15,Not want
+P093,Adults,must,20,Not want
+P093,Adults,can,16,Want
+P093,Adults,Vnpa,13,Want
+P093,Adults,RMnpa,11,Not want
+P093,Adults,must,19,Not want
+P093,Adults,Vnpa,4,Want
+P093,Adults,RMnpa,12,Not want
+P093,Adults,Vnpa,8,Want
+P093,Adults,must,24,Not want
+P093,Adults,can,25,Want
+P093,Adults,Vnpa,14,Want
+P093,Adults,RMnpa,5,Not want
+P093,Adults,can,18,Want
+P093,Adults,RMnpa,9,Not want
+P093,Adults,can,21,Want
+P093,Adults,must,17,Not want
+P094,Adults,must,19,Not want
+P094,Adults,Vnpa,14,Want
+P094,Adults,Vnpa,7,Want
+P094,Adults,RMnpa,15,Not want
+P094,Adults,can,1,Want
+P094,Adults,can,16,Want
+P094,Adults,must,22,Not want
+P094,Adults,can,23,Want
+P094,Adults,must,2,Not want
+P094,Adults,RMnpa,5,Not want
+P094,Adults,Vnpa,4,Want
+P094,Adults,RMnpa,11,Not want
+P094,Adults,must,24,Not want
+P094,Adults,can,21,Want
+P094,Adults,RMnpa,3,Not want
+P094,Adults,must,20,Not want
+P094,Adults,can,18,Want
+P094,Adults,RMnpa,9,Not want
+P094,Adults,can,25,Want
+P094,Adults,Vnpa,10,Want
+P094,Adults,RMnpa,12,Not want
+P094,Adults,Vnpa,13,Want
+P094,Adults,must,17,Not want
+P094,Adults,Vnpa,8,Want
+P095,Adults,must,22,Not want
+P095,Adults,must,19,Want
+P095,Adults,RMnpa,3,Not want
+P095,Adults,RMnpa,5,Not want
+P095,Adults,can,25,Want
+P095,Adults,Vnpa,10,Want
+P095,Adults,must,2,Not want
+P095,Adults,RMnpa,11,Not want
+P095,Adults,can,16,Want
+P095,Adults,Vnpa,4,Want
+P095,Adults,Vnpa,14,Not want
+P095,Adults,must,17,Not want
+P095,Adults,Vnpa,8,Want
+P095,Adults,can,1,Want
+P095,Adults,can,18,Want
+P095,Adults,must,24,Not want
+P095,Adults,Vnpa,7,Want
+P095,Adults,must,20,Not want
+P095,Adults,can,21,Want
+P095,Adults,can,23,Want
+P095,Adults,RMnpa,15,Not want
+P095,Adults,Vnpa,13,Want
+P095,Adults,RMnpa,12,Not want
+P095,Adults,RMnpa,9,Not want
+P096,Adults,can,21,Want
+P096,Adults,Vnpa,10,Not want
+P096,Adults,can,18,Want
+P096,Adults,RMnpa,9,Not want
+P096,Adults,can,16,Want
+P096,Adults,must,17,Not want
+P096,Adults,Vnpa,8,Not want
+P096,Adults,RMnpa,15,Not want
+P096,Adults,RMnpa,5,Not want
+P096,Adults,can,23,Want
+P096,Adults,RMnpa,11,Not want
+P096,Adults,must,24,Not want
+P096,Adults,must,20,Not want
+P096,Adults,can,1,Want
+P096,Adults,Vnpa,14,Uncertain
+P096,Adults,can,25,Want
+P096,Adults,Vnpa,7,Not want
+P096,Adults,RMnpa,12,Not want
+P096,Adults,RMnpa,3,Not want
+P096,Adults,Vnpa,13,Uncertain
+P096,Adults,Vnpa,4,Want
+P096,Adults,must,2,Not want
+P096,Adults,must,19,Not want
+P096,Adults,must,22,Not want
+P097,Adults,Vnpa,14,Not want
+P097,Adults,can,18,Want
+P097,Adults,must,24,Not want
+P097,Adults,must,19,Not want
+P097,Adults,RMnpa,11,Not want
+P097,Adults,Vnpa,7,Want
+P097,Adults,RMnpa,3,Not want
+P097,Adults,RMnpa,15,Not want
+P097,Adults,RMnpa,12,Not want
+P097,Adults,must,22,Not want
+P097,Adults,Vnpa,4,Not want
+P097,Adults,must,17,Not want
+P097,Adults,Vnpa,8,Not want
+P097,Adults,can,21,Want
+P097,Adults,can,16,Want
+P097,Adults,can,25,Want
+P097,Adults,can,23,Want
+P097,Adults,must,2,Not want
+P097,Adults,can,1,Want
+P097,Adults,must,20,Not want
+P097,Adults,RMnpa,9,Not want
+P097,Adults,RMnpa,5,Not want
+P097,Adults,Vnpa,13,Not want
+P097,Adults,Vnpa,10,Not want
+P098,Adults,can,25,Want
+P098,Adults,must,17,Not want
+P098,Adults,Vnpa,8,Want
+P098,Adults,Vnpa,7,Want
+P098,Adults,must,22,Not want
+P098,Adults,Vnpa,14,Want
+P098,Adults,RMnpa,9,Not want
+P098,Adults,must,20,Not want
+P098,Adults,can,23,Want
+P098,Adults,must,2,Not want
+P098,Adults,RMnpa,12,Not want
+P098,Adults,Vnpa,13,Want
+P098,Adults,can,18,Want
+P098,Adults,Vnpa,10,Want
+P098,Adults,RMnpa,11,Not want
+P098,Adults,must,24,Not want
+P098,Adults,Vnpa,4,Want
+P098,Adults,can,21,Want
+P098,Adults,RMnpa,5,Not want
+P098,Adults,RMnpa,3,Not want
+P098,Adults,must,19,Not want
+P098,Adults,RMnpa,15,Not want
+P098,Adults,can,1,Want
+P098,Adults,can,16,Want
+P099,Adults,Vnpa,10,Want
+P099,Adults,must,2,Not want
+P099,Adults,can,1,Want
+P099,Adults,can,23,Want
+P099,Adults,RMnpa,9,Not want
+P099,Adults,Vnpa,4,Want
+P099,Adults,RMnpa,5,Not want
+P099,Adults,Vnpa,8,Want
+P099,Adults,RMnpa,12,Not want
+P099,Adults,can,18,Want
+P099,Adults,must,22,Not want
+P099,Adults,must,19,Not want
+P099,Adults,must,17,Not want
+P099,Adults,Vnpa,13,Want
+P099,Adults,RMnpa,15,Not want
+P099,Adults,can,16,Want
+P099,Adults,can,21,Want
+P099,Adults,Vnpa,14,Want
+P099,Adults,can,25,Want
+P099,Adults,RMnpa,11,Not want
+P099,Adults,Vnpa,7,Want
+P099,Adults,must,24,Not want
+P099,Adults,RMnpa,3,Not want
+P099,Adults,must,20,Not want
+P100,Adults,can,18,Want
+P100,Adults,can,21,Want
+P100,Adults,must,2,Not want
+P100,Adults,must,22,Not want
+P100,Adults,RMnpa,5,Not want
+P100,Adults,Vnpa,7,Want
+P100,Adults,RMnpa,9,Not want
+P100,Adults,Vnpa,4,Want
+P100,Adults,Vnpa,10,Want
+P100,Adults,RMnpa,12,Not want
+P100,Adults,must,17,Not want
+P100,Adults,must,20,Not want
+P100,Adults,RMnpa,3,Not want
+P100,Adults,can,16,Want
+P100,Adults,can,25,Want
+P100,Adults,can,1,Want
+P100,Adults,can,23,Want
+P100,Adults,must,24,Not want
+P100,Adults,RMnpa,15,Not want
+P100,Adults,Vnpa,13,Uncertain
+P100,Adults,Vnpa,8,Want
+P100,Adults,must,19,Not want
+P100,Adults,Vnpa,14,Want
+P100,Adults,RMnpa,11,Not want
+P101,Adults,RMnpa,3,Not want
+P101,Adults,can,18,Want
+P101,Adults,must,20,Not want
+P101,Adults,RMnpa,9,Not want
+P101,Adults,can,1,Want
+P101,Adults,Vnpa,7,Uncertain
+P101,Adults,Vnpa,14,Want
+P101,Adults,Vnpa,10,Want
+P101,Adults,Vnpa,8,Want
+P101,Adults,must,22,Not want
+P101,Adults,can,16,Want
+P101,Adults,RMnpa,12,Not want
+P101,Adults,must,24,Not want
+P101,Adults,Vnpa,4,Want
+P101,Adults,must,19,Not want
+P101,Adults,can,23,Want
+P101,Adults,RMnpa,5,Not want
+P101,Adults,must,2,Not want
+P101,Adults,Vnpa,13,Want
+P101,Adults,must,17,Not want
+P101,Adults,RMnpa,15,Not want
+P101,Adults,can,21,Want
+P101,Adults,RMnpa,11,Not want
+P101,Adults,can,25,Want
+P102,Adults,must,2,Not want
+P102,Adults,can,1,Want
+P102,Adults,can,18,Want
+P102,Adults,must,24,Not want
+P102,Adults,must,22,Not want
+P102,Adults,RMnpa,12,Uncertain
+P102,Adults,can,16,Want
+P102,Adults,RMnpa,9,Uncertain
+P102,Adults,Vnpa,7,Want
+P102,Adults,can,25,Want
+P102,Adults,can,23,Want
+P102,Adults,RMnpa,11,Uncertain
+P102,Adults,must,20,Not want
+P102,Adults,Vnpa,10,Want
+P102,Adults,Vnpa,13,Uncertain
+P102,Adults,can,21,Want
+P102,Adults,Vnpa,4,Want
+P102,Adults,RMnpa,15,Uncertain
+P102,Adults,Vnpa,8,Uncertain
+P102,Adults,Vnpa,14,Uncertain
+P102,Adults,must,19,Not want
+P102,Adults,must,17,Not want
+P102,Adults,RMnpa,5,Uncertain
+P102,Adults,RMnpa,3,Uncertain
+P103,Adults,must,17,Not want
+P103,Adults,RMnpa,11,Uncertain
+P103,Adults,can,18,Want
+P103,Adults,RMnpa,3,Not want
+P103,Adults,can,1,Want
+P103,Adults,can,25,Want
+P103,Adults,RMnpa,5,Not want
+P103,Adults,Vnpa,8,Want
+P103,Adults,must,2,Not want
+P103,Adults,must,19,Not want
+P103,Adults,can,21,Want
+P103,Adults,RMnpa,12,Not want
+P103,Adults,Vnpa,7,Want
+P103,Adults,Vnpa,13,Want
+P103,Adults,Vnpa,14,Want
+P103,Adults,can,16,Want
+P103,Adults,RMnpa,15,Not want
+P103,Adults,Vnpa,4,Want
+P103,Adults,can,23,Want
+P103,Adults,must,22,Not want
+P103,Adults,Vnpa,10,Want
+P103,Adults,RMnpa,9,Not want
+P103,Adults,must,20,Not want
+P103,Adults,must,24,Not want
+P104,Adults,can,1,Want
+P104,Adults,can,25,Want
+P104,Adults,RMnpa,5,Not want
+P104,Adults,must,24,Not want
+P104,Adults,can,21,Want
+P104,Adults,must,22,Not want
+P104,Adults,must,20,Not want
+P104,Adults,Vnpa,13,Want
+P104,Adults,RMnpa,3,Not want
+P104,Adults,can,23,Want
+P104,Adults,RMnpa,15,Not want
+P104,Adults,can,18,Want
+P104,Adults,must,17,Not want
+P104,Adults,must,19,Not want
+P104,Adults,RMnpa,12,Not want
+P104,Adults,RMnpa,11,Not want
+P104,Adults,must,2,Not want
+P104,Adults,Vnpa,4,Want
+P104,Adults,Vnpa,14,Want
+P104,Adults,Vnpa,8,Want
+P104,Adults,can,16,Want
+P104,Adults,RMnpa,9,Not want
+P104,Adults,Vnpa,10,Want
+P104,Adults,Vnpa,7,Want
+P105,Adults,can,16,Want
+P105,Adults,Vnpa,14,Want
+P105,Adults,RMnpa,9,Not want
+P105,Adults,Vnpa,7,Want
+P105,Adults,must,22,Not want
+P105,Adults,RMnpa,12,Not want
+P105,Adults,RMnpa,11,Not want
+P105,Adults,RMnpa,3,Not want
+P105,Adults,Vnpa,10,Want
+P105,Adults,must,2,Not want
+P105,Adults,must,19,Not want
+P105,Adults,Vnpa,8,Want
+P105,Adults,RMnpa,5,Not want
+P105,Adults,can,25,Want
+P105,Adults,can,21,Want
+P105,Adults,must,20,Not want
+P105,Adults,can,23,Want
+P105,Adults,Vnpa,4,Want
+P105,Adults,RMnpa,15,Not want
+P105,Adults,Vnpa,13,Want
+P105,Adults,must,17,Not want
+P105,Adults,can,18,Want
+P105,Adults,can,1,Want
+P105,Adults,must,24,Not want
+P106,Adults,can,23,Want
+P106,Adults,Vnpa,13,Want
+P106,Adults,must,17,Not want
+P106,Adults,must,19,Not want
+P106,Adults,must,2,Not want
+P106,Adults,must,22,Not want
+P106,Adults,Vnpa,8,Want
+P106,Adults,RMnpa,9,Not want
+P106,Adults,can,1,Want
+P106,Adults,can,21,Want
+P106,Adults,RMnpa,5,Not want
+P106,Adults,can,18,Want
+P106,Adults,must,20,Not want
+P106,Adults,can,16,Want
+P106,Adults,Vnpa,10,Want
+P106,Adults,RMnpa,15,Not want
+P106,Adults,Vnpa,4,Want
+P106,Adults,RMnpa,12,Not want
+P106,Adults,Vnpa,7,Not want
+P106,Adults,RMnpa,3,Not want
+P106,Adults,can,25,Want
+P106,Adults,Vnpa,14,Want
+P106,Adults,must,24,Not want
+P106,Adults,RMnpa,11,Not want
+P107,Adults,Vnpa,8,Want
+P107,Adults,Vnpa,7,Want
+P107,Adults,RMnpa,15,Not want
+P107,Adults,can,18,Want
+P107,Adults,RMnpa,12,Not want
+P107,Adults,must,22,Not want
+P107,Adults,must,20,Not want
+P107,Adults,RMnpa,9,Not want
+P107,Adults,Vnpa,13,Want
+P107,Adults,RMnpa,3,Not want
+P107,Adults,must,17,Not want
+P107,Adults,RMnpa,11,Not want
+P107,Adults,can,1,Want
+P107,Adults,Vnpa,14,Want
+P107,Adults,Vnpa,10,Want
+P107,Adults,can,16,Want
+P107,Adults,can,21,Want
+P107,Adults,must,24,Not want
+P107,Adults,RMnpa,5,Not want
+P107,Adults,must,2,Not want
+P107,Adults,must,19,Not want
+P107,Adults,can,23,Want
+P107,Adults,can,25,Want
+P107,Adults,Vnpa,4,Want
+P108,Adults,can,23,Want
+P108,Adults,Vnpa,8,Want
+P108,Adults,can,1,Not want
+P108,Adults,RMnpa,9,Not want
+P108,Adults,must,24,Not want
+P108,Adults,Vnpa,7,Want
+P108,Adults,can,16,Want
+P108,Adults,must,2,Not want
+P108,Adults,can,18,Want
+P108,Adults,RMnpa,11,Not want
+P108,Adults,can,21,Want
+P108,Adults,can,25,Want
+P108,Adults,must,19,Not want
+P108,Adults,must,17,Not want
+P108,Adults,must,20,Not want
+P108,Adults,must,22,Not want
+P108,Adults,RMnpa,15,Not want
+P108,Adults,Vnpa,14,Want
+P108,Adults,RMnpa,3,Not want
+P108,Adults,Vnpa,13,Want
+P108,Adults,RMnpa,5,Not want
+P108,Adults,Vnpa,10,Want
+P108,Adults,RMnpa,12,Not want
+P108,Adults,Vnpa,4,Want
+P109,Adults,Vnpa,7,Want
+P109,Adults,Vnpa,10,Want
+P109,Adults,can,21,Want
+P109,Adults,RMnpa,9,Not want
+P109,Adults,Vnpa,13,Want
+P109,Adults,must,17,Not want
+P109,Adults,RMnpa,3,Not want
+P109,Adults,can,16,Want
+P109,Adults,must,22,Not want
+P109,Adults,must,24,Not want
+P109,Adults,can,25,Want
+P109,Adults,must,20,Not want
+P109,Adults,can,23,Want
+P109,Adults,RMnpa,12,Not want
+P109,Adults,Vnpa,4,Want
+P109,Adults,must,2,Not want
+P109,Adults,RMnpa,15,Not want
+P109,Adults,RMnpa,5,Not want
+P109,Adults,can,1,Want
+P109,Adults,Vnpa,14,Want
+P109,Adults,RMnpa,11,Not want
+P109,Adults,Vnpa,8,Want
+P109,Adults,must,19,Not want
+P109,Adults,can,18,Want
+P110,Adults,RMnpa,11,Not want
+P110,Adults,must,22,Not want
+P110,Adults,can,16,Want
+P110,Adults,can,18,Want
+P110,Adults,RMnpa,15,Not want
+P110,Adults,RMnpa,12,Not want
+P110,Adults,can,25,Want
+P110,Adults,Vnpa,13,Want
+P110,Adults,must,2,Not want
+P110,Adults,must,24,Not want
+P110,Adults,RMnpa,5,Not want
+P110,Adults,Vnpa,14,Want
+P110,Adults,must,20,Not want
+P110,Adults,must,17,Not want
+P110,Adults,RMnpa,9,Not want
+P110,Adults,must,19,Not want
+P110,Adults,Vnpa,10,Want
+P110,Adults,Vnpa,8,Want
+P110,Adults,Vnpa,4,Want
+P110,Adults,Vnpa,7,Want
+P110,Adults,can,21,Want
+P110,Adults,RMnpa,3,Not want
+P110,Adults,can,1,Want
+P110,Adults,can,23,Want
+P111,Adults,RMnpa,3,Not want
+P111,Adults,must,24,Not want
+P111,Adults,RMnpa,15,Not want
+P111,Adults,must,2,Not want
+P111,Adults,Vnpa,7,Want
+P111,Adults,can,1,Want
+P111,Adults,Vnpa,14,Want
+P111,Adults,can,18,Want
+P111,Adults,can,23,Want
+P111,Adults,can,21,Want
+P111,Adults,Vnpa,4,Not want
+P111,Adults,RMnpa,5,Not want
+P111,Adults,Vnpa,8,Not want
+P111,Adults,must,17,Not want
+P111,Adults,must,19,Not want
+P111,Adults,can,16,Want
+P111,Adults,can,25,Want
+P111,Adults,RMnpa,9,Not want
+P111,Adults,must,20,Not want
+P111,Adults,RMnpa,11,Not want
+P111,Adults,Vnpa,13,Want
+P111,Adults,RMnpa,12,Not want
+P111,Adults,Vnpa,10,Want
+P111,Adults,must,22,Not want
+P112,Adults,RMnpa,15,Not want
+P112,Adults,can,25,Want
+P112,Adults,must,22,Not want
+P112,Adults,Vnpa,7,Want
+P112,Adults,Vnpa,10,Want
+P112,Adults,can,23,Want
+P112,Adults,RMnpa,11,Not want
+P112,Adults,Vnpa,8,Want
+P112,Adults,RMnpa,3,Not want
+P112,Adults,Vnpa,13,Want
+P112,Adults,must,17,Not want
+P112,Adults,can,16,Want
+P112,Adults,Vnpa,14,Want
+P112,Adults,can,18,Want
+P112,Adults,Vnpa,4,Want
+P112,Adults,RMnpa,5,Not want
+P112,Adults,can,21,Want
+P112,Adults,RMnpa,9,Not want
+P112,Adults,must,19,Not want
+P112,Adults,RMnpa,12,Not want
+P112,Adults,must,2,Not want
+P112,Adults,can,1,Want
+P112,Adults,must,20,Not want
+P112,Adults,must,24,Not want
+P113,Adults,must,17,Not want
+P113,Adults,RMnpa,3,Not want
+P113,Adults,Vnpa,4,Want
+P113,Adults,can,1,Want
+P113,Adults,RMnpa,9,Not want
+P113,Adults,Vnpa,13,Want
+P113,Adults,Vnpa,8,Want
+P113,Adults,can,21,Want
+P113,Adults,must,22,Not want
+P113,Adults,can,25,Want
+P113,Adults,must,19,Not want
+P113,Adults,Vnpa,14,Want
+P113,Adults,can,16,Want
+P113,Adults,RMnpa,12,Not want
+P113,Adults,RMnpa,15,Not want
+P113,Adults,can,18,Want
+P113,Adults,must,2,Not want
+P113,Adults,Vnpa,10,Want
+P113,Adults,must,20,Not want
+P113,Adults,can,23,Want
+P113,Adults,RMnpa,5,Not want
+P113,Adults,RMnpa,11,Not want
+P113,Adults,must,24,Not want
+P113,Adults,Vnpa,7,Want
+P114,Adults,can,1,Want
+P114,Adults,can,18,Want
+P114,Adults,can,23,Want
+P114,Adults,must,24,Not want
+P114,Adults,must,2,Not want
+P114,Adults,Vnpa,10,Want
+P114,Adults,can,21,Want
+P114,Adults,RMnpa,15,Not want
+P114,Adults,Vnpa,4,Want
+P114,Adults,RMnpa,5,Not want
+P114,Adults,Vnpa,8,Want
+P114,Adults,must,19,Not want
+P114,Adults,can,16,Want
+P114,Adults,RMnpa,3,Not want
+P114,Adults,must,20,Not want
+P114,Adults,can,25,Want
+P114,Adults,Vnpa,14,Want
+P114,Adults,must,22,Not want
+P114,Adults,RMnpa,9,Not want
+P114,Adults,Vnpa,7,Want
+P114,Adults,must,17,Not want
+P114,Adults,Vnpa,13,Want
+P114,Adults,RMnpa,12,Not want
+P114,Adults,RMnpa,11,Not want
+P115,Adults,Vnpa,7,Want
+P115,Adults,Vnpa,13,Want
+P115,Adults,must,20,Not want
+P115,Adults,RMnpa,5,Not want
+P115,Adults,must,2,Not want
+P115,Adults,must,22,Not want
+P115,Adults,RMnpa,15,Not want
+P115,Adults,must,19,Not want
+P115,Adults,Vnpa,10,Want
+P115,Adults,Vnpa,8,Want
+P115,Adults,can,23,Want
+P115,Adults,can,16,Want
+P115,Adults,RMnpa,9,Not want
+P115,Adults,Vnpa,14,Want
+P115,Adults,Vnpa,4,Want
+P115,Adults,can,1,Want
+P115,Adults,can,21,Want
+P115,Adults,RMnpa,12,Not want
+P115,Adults,can,18,Want
+P115,Adults,can,25,Want
+P115,Adults,must,24,Not want
+P115,Adults,must,17,Not want
+P115,Adults,RMnpa,3,Not want
+P115,Adults,RMnpa,11,Not want
+P116,Adults,can,18,Want
+P116,Adults,must,17,Not want
+P116,Adults,must,19,Not want
+P116,Adults,RMnpa,15,Not want
+P116,Adults,Vnpa,4,Want
+P116,Adults,RMnpa,9,Not want
+P116,Adults,can,25,Want
+P116,Adults,can,23,Want
+P116,Adults,must,24,Not want
+P116,Adults,can,1,Want
+P116,Adults,Vnpa,13,Not want
+P116,Adults,must,20,Not want
+P116,Adults,RMnpa,3,Not want
+P116,Adults,can,16,Want
+P116,Adults,must,22,Not want
+P116,Adults,can,21,Want
+P116,Adults,Vnpa,7,Want
+P116,Adults,Vnpa,10,Want
+P116,Adults,RMnpa,12,Not want
+P116,Adults,RMnpa,11,Not want
+P116,Adults,Vnpa,8,Want
+P116,Adults,must,2,Not want
+P116,Adults,RMnpa,5,Not want
+P116,Adults,Vnpa,14,Not want
+P117,Adults,Vnpa,14,Not want
+P117,Adults,Vnpa,13,Want
+P117,Adults,can,18,Want
+P117,Adults,can,23,Want
+P117,Adults,can,21,Want
+P117,Adults,must,22,Not want
+P117,Adults,must,17,Not want
+P117,Adults,must,20,Not want
+P117,Adults,Vnpa,8,Want
+P117,Adults,Vnpa,4,Want
+P117,Adults,Vnpa,7,Want
+P117,Adults,must,19,Not want
+P117,Adults,RMnpa,5,Not want
+P117,Adults,Vnpa,10,Want
+P117,Adults,must,2,Not want
+P117,Adults,RMnpa,12,Not want
+P117,Adults,can,16,Want
+P117,Adults,RMnpa,3,Not want
+P117,Adults,RMnpa,9,Not want
+P117,Adults,must,24,Not want
+P117,Adults,RMnpa,15,Not want
+P117,Adults,RMnpa,11,Not want
+P117,Adults,can,25,Want
+P117,Adults,can,1,Want
+P118,Adults,must,22,Not want
+P118,Adults,RMnpa,5,Not want
+P118,Adults,must,17,Not want
+P118,Adults,Vnpa,4,Want
+P118,Adults,Vnpa,8,Want
+P118,Adults,RMnpa,9,Not want
+P118,Adults,RMnpa,11,Not want
+P118,Adults,RMnpa,15,Not want
+P118,Adults,can,23,Want
+P118,Adults,RMnpa,3,Not want
+P118,Adults,must,24,Not want
+P118,Adults,RMnpa,12,Not want
+P118,Adults,Vnpa,13,Want
+P118,Adults,can,16,Want
+P118,Adults,can,18,Want
+P118,Adults,must,19,Not want
+P118,Adults,must,20,Not want
+P118,Adults,can,21,Want
+P118,Adults,Vnpa,10,Want
+P118,Adults,Vnpa,7,Want
+P118,Adults,must,2,Not want
+P118,Adults,can,1,Want
+P118,Adults,can,25,Want
+P118,Adults,Vnpa,14,Want
+P119,Adults,must,2,Not want
+P119,Adults,RMnpa,5,Not want
+P119,Adults,Vnpa,8,Want
+P119,Adults,RMnpa,3,Not want
+P119,Adults,must,24,Not want
+P119,Adults,Vnpa,13,Want
+P119,Adults,Vnpa,4,Want
+P119,Adults,can,25,Want
+P119,Adults,must,17,Not want
+P119,Adults,must,19,Want
+P119,Adults,can,1,Want
+P119,Adults,RMnpa,9,Not want
+P119,Adults,Vnpa,7,Want
+P119,Adults,can,18,Want
+P119,Adults,can,23,Want
+P119,Adults,Vnpa,14,Want
+P119,Adults,RMnpa,12,Not want
+P119,Adults,RMnpa,15,Not want
+P119,Adults,must,22,Not want
+P119,Adults,must,20,Not want
+P119,Adults,RMnpa,11,Not want
+P119,Adults,Vnpa,10,Want
+P119,Adults,can,16,Want
+P119,Adults,can,21,Not want
+P120,Adults,Vnpa,4,Want
+P120,Adults,Vnpa,10,Want
+P120,Adults,can,21,Want
+P120,Adults,must,17,Not want
+P120,Adults,must,22,Not want
+P120,Adults,RMnpa,11,Uncertain
+P120,Adults,Vnpa,7,Want
+P120,Adults,RMnpa,9,Not want
+P120,Adults,can,1,Not want
+P120,Adults,must,24,Not want
+P120,Adults,can,25,Want
+P120,Adults,Vnpa,13,Want
+P120,Adults,can,23,Want
+P120,Adults,must,2,Not want
+P120,Adults,must,19,Not want
+P120,Adults,RMnpa,12,Not want
+P120,Adults,can,16,Want
+P120,Adults,can,18,Want
+P120,Adults,RMnpa,15,Not want
+P120,Adults,RMnpa,3,Want
+P120,Adults,Vnpa,14,Want
+P120,Adults,Vnpa,8,Want
+P120,Adults,RMnpa,5,Want
+P120,Adults,must,20,Not want
+P121,Adults,must,24,Not want
+P121,Adults,can,1,Want
+P121,Adults,must,17,Not want
+P121,Adults,Vnpa,13,Uncertain
+P121,Adults,must,19,Not want
+P121,Adults,Vnpa,4,Uncertain
+P121,Adults,RMnpa,5,Not want
+P121,Adults,Vnpa,7,Want
+P121,Adults,RMnpa,15,Not want
+P121,Adults,can,16,Want
+P121,Adults,RMnpa,9,Not want
+P121,Adults,can,25,Want
+P121,Adults,can,18,Want
+P121,Adults,Vnpa,10,Want
+P121,Adults,can,23,Want
+P121,Adults,Vnpa,14,Uncertain
+P121,Adults,can,21,Want
+P121,Adults,RMnpa,3,Not want
+P121,Adults,must,20,Not want
+P121,Adults,RMnpa,11,Not want
+P121,Adults,Vnpa,8,Want
+P121,Adults,must,22,Not want
+P121,Adults,must,2,Not want
+P121,Adults,RMnpa,12,Not want
+P122,Adults,RMnpa,11,Not want
+P122,Adults,RMnpa,15,Not want
+P122,Adults,must,22,Not want
+P122,Adults,must,20,Not want
+P122,Adults,RMnpa,5,Not want
+P122,Adults,must,24,Not want
+P122,Adults,Vnpa,7,Want
+P122,Adults,Vnpa,13,Want
+P122,Adults,Vnpa,14,Want
+P122,Adults,must,19,Not want
+P122,Adults,Vnpa,8,Want
+P122,Adults,can,25,Want
+P122,Adults,must,2,Not want
+P122,Adults,RMnpa,9,Not want
+P122,Adults,RMnpa,3,Not want
+P122,Adults,can,23,Want
+P122,Adults,can,21,Want
+P122,Adults,can,18,Want
+P122,Adults,Vnpa,10,Want
+P122,Adults,Vnpa,4,Want
+P122,Adults,can,16,Want
+P122,Adults,RMnpa,12,Not want
+P122,Adults,can,1,Want
+P122,Adults,must,17,Not want
+P123,Adults,RMnpa,5,Not want
+P123,Adults,can,16,Want
+P123,Adults,can,25,Want
+P123,Adults,can,18,Want
+P123,Adults,must,24,Not want
+P123,Adults,Vnpa,4,Want
+P123,Adults,can,21,Want
+P123,Adults,Vnpa,13,Want
+P123,Adults,can,1,Want
+P123,Adults,Vnpa,14,Want
+P123,Adults,RMnpa,3,Not want
+P123,Adults,RMnpa,9,Not want
+P123,Adults,must,22,Not want
+P123,Adults,must,17,Not want
+P123,Adults,RMnpa,12,Not want
+P123,Adults,Vnpa,10,Want
+P123,Adults,Vnpa,8,Want
+P123,Adults,must,2,Not want
+P123,Adults,must,20,Not want
+P123,Adults,RMnpa,15,Not want
+P123,Adults,RMnpa,11,Not want
+P123,Adults,can,23,Want
+P123,Adults,Vnpa,7,Want
+P123,Adults,must,19,Not want
+P124,Adults,RMnpa,3,Want
+P124,Adults,Vnpa,4,Want
+P124,Adults,must,2,Not want
+P124,Adults,Vnpa,13,Want
+P124,Adults,RMnpa,15,Not want
+P124,Adults,can,21,Want
+P124,Adults,can,16,Want
+P124,Adults,can,18,Want
+P124,Adults,can,1,Want
+P124,Adults,can,23,Want
+P124,Adults,Vnpa,7,Want
+P124,Adults,Vnpa,10,Want
+P124,Adults,must,17,Not want
+P124,Adults,RMnpa,9,Not want
+P124,Adults,can,25,Want
+P124,Adults,must,24,Not want
+P124,Adults,Vnpa,8,Want
+P124,Adults,must,22,Not want
+P124,Adults,must,19,Not want
+P124,Adults,RMnpa,12,Not want
+P124,Adults,Vnpa,14,Uncertain
+P124,Adults,RMnpa,11,Not want
+P124,Adults,RMnpa,5,Not want
+P124,Adults,must,20,Not want
+P125,Adults,can,25,Want
+P125,Adults,must,24,Not want
+P125,Adults,can,18,Want
+P125,Adults,can,1,Want
+P125,Adults,RMnpa,9,Not want
+P125,Adults,RMnpa,15,Not want
+P125,Adults,can,23,Want
+P125,Adults,Vnpa,7,Want
+P125,Adults,must,22,Not want
+P125,Adults,must,20,Not want
+P125,Adults,RMnpa,11,Not want
+P125,Adults,Vnpa,8,Want
+P125,Adults,Vnpa,13,Want
+P125,Adults,must,2,Not want
+P125,Adults,can,16,Want
+P125,Adults,RMnpa,5,Not want
+P125,Adults,Vnpa,10,Want
+P125,Adults,RMnpa,3,Not want
+P125,Adults,Vnpa,14,Want
+P125,Adults,Vnpa,4,Want
+P125,Adults,can,21,Want
+P125,Adults,must,17,Not want
+P125,Adults,must,19,Not want
+P125,Adults,RMnpa,12,Not want
+P126,Adults,Vnpa,14,Not want
+P126,Adults,must,2,Not want
+P126,Adults,Vnpa,13,Want
+P126,Adults,can,25,Want
+P126,Adults,must,22,Not want
+P126,Adults,must,17,Not want
+P126,Adults,RMnpa,3,Not want
+P126,Adults,RMnpa,9,Not want
+P126,Adults,Vnpa,10,Want
+P126,Adults,Vnpa,7,Want
+P126,Adults,RMnpa,12,Not want
+P126,Adults,can,23,Want
+P126,Adults,must,19,Not want
+P126,Adults,Vnpa,4,Want
+P126,Adults,can,18,Want
+P126,Adults,must,24,Not want
+P126,Adults,RMnpa,15,Not want
+P126,Adults,can,1,Want
+P126,Adults,RMnpa,11,Not want
+P126,Adults,must,20,Not want
+P126,Adults,RMnpa,5,Not want
+P126,Adults,can,16,Want
+P126,Adults,can,21,Want
+P126,Adults,Vnpa,8,Want
